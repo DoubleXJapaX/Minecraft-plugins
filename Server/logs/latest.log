@@ -1,0 +1,1692 @@
+[11:32:04] [Server thread/INFO]: Starting minecraft server version 1.8
+[11:32:04] [Server thread/INFO]: Loading properties
+[11:32:04] [Server thread/INFO]: Default game type: SURVIVAL
+[11:32:04] [Server thread/INFO]: This server is running CraftBukkit version git-Spigot-550ebace-7019900e2 (MC: 1.8) (Implementing API version 1.8-R0.1-SNAPSHOT)
+[11:32:04] [Server thread/INFO]: Debug logging is disabled
+[11:32:04] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[11:32:04] [Server thread/INFO]: Using 4 threads for Netty based IO
+[11:32:04] [Server thread/INFO]: Generating keypair
+[11:32:04] [Server thread/INFO]: Starting Minecraft server on *:25565
+[11:32:05] [Server thread/INFO]: Set PluginClassLoader as parallel capable
+[11:32:05] [Server thread/INFO]: [Tutorial] Loading Tutorial v1.0
+[11:32:05] [Server thread/INFO]: [PluginAdvanced] Loading PluginAdvanced v1.0
+[11:32:05] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[11:32:05] [Server thread/INFO]: Preparing level "world"
+[11:32:05] [Server thread/INFO]: -------- World Settings For [world] --------
+[11:32:05] [Server thread/INFO]: Item Despawn Rate: 6000
+[11:32:05] [Server thread/INFO]: Item Merge Radius: 2.5
+[11:32:05] [Server thread/INFO]: Anti X-Ray: true
+[11:32:05] [Server thread/INFO]: 	Engine Mode: 1
+[11:32:05] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[11:32:05] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[11:32:05] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[11:32:05] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[11:32:05] [Server thread/INFO]: View Distance: 10
+[11:32:05] [Server thread/INFO]: Experience Merge Radius: 3.0
+[11:32:05] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[11:32:05] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[11:32:05] [Server thread/INFO]: Clear tick list: false
+[11:32:05] [Server thread/INFO]: Mob Spawn Range: 4
+[11:32:05] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[11:32:05] [Server thread/INFO]: Cane Growth Modifier: 100%
+[11:32:05] [Server thread/INFO]: Melon Growth Modifier: 100%
+[11:32:05] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[11:32:05] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[11:32:05] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[11:32:05] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[11:32:05] [Server thread/INFO]: Sending up to 10 chunks per packet
+[11:32:05] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[11:32:05] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[11:32:05] [Server thread/INFO]: Random Lighting Updates: false
+[11:32:05] [Server thread/INFO]: Structure Info Saving: true
+[11:32:05] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[11:32:05] [Server thread/INFO]: Max TNT Explosions: 100
+[11:32:05] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[11:32:05] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[11:32:05] [Server thread/INFO]: Max Entity Collisions: 8
+[11:32:05] [Server thread/INFO]: Alternative Hopper Ticking: false
+[11:32:05] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[11:32:05] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[11:32:05] [Server thread/INFO]: Item Despawn Rate: 6000
+[11:32:05] [Server thread/INFO]: Item Merge Radius: 2.5
+[11:32:05] [Server thread/INFO]: Anti X-Ray: true
+[11:32:05] [Server thread/INFO]: 	Engine Mode: 1
+[11:32:05] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[11:32:05] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[11:32:05] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[11:32:05] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[11:32:05] [Server thread/INFO]: View Distance: 10
+[11:32:05] [Server thread/INFO]: Experience Merge Radius: 3.0
+[11:32:05] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[11:32:05] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[11:32:05] [Server thread/INFO]: Clear tick list: false
+[11:32:05] [Server thread/INFO]: Mob Spawn Range: 4
+[11:32:05] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[11:32:05] [Server thread/INFO]: Cane Growth Modifier: 100%
+[11:32:05] [Server thread/INFO]: Melon Growth Modifier: 100%
+[11:32:05] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[11:32:05] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[11:32:05] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[11:32:05] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[11:32:05] [Server thread/INFO]: Sending up to 10 chunks per packet
+[11:32:05] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[11:32:05] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[11:32:05] [Server thread/INFO]: Random Lighting Updates: false
+[11:32:05] [Server thread/INFO]: Structure Info Saving: true
+[11:32:05] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[11:32:05] [Server thread/INFO]: Max TNT Explosions: 100
+[11:32:05] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[11:32:05] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[11:32:05] [Server thread/INFO]: Max Entity Collisions: 8
+[11:32:05] [Server thread/INFO]: Alternative Hopper Ticking: false
+[11:32:05] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[11:32:05] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[11:32:05] [Server thread/INFO]: Item Despawn Rate: 6000
+[11:32:05] [Server thread/INFO]: Item Merge Radius: 2.5
+[11:32:05] [Server thread/INFO]: Anti X-Ray: true
+[11:32:05] [Server thread/INFO]: 	Engine Mode: 1
+[11:32:05] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[11:32:05] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[11:32:05] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[11:32:05] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[11:32:05] [Server thread/INFO]: View Distance: 10
+[11:32:05] [Server thread/INFO]: Experience Merge Radius: 3.0
+[11:32:05] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[11:32:05] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[11:32:05] [Server thread/INFO]: Clear tick list: false
+[11:32:05] [Server thread/INFO]: Mob Spawn Range: 4
+[11:32:05] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[11:32:05] [Server thread/INFO]: Cane Growth Modifier: 100%
+[11:32:05] [Server thread/INFO]: Melon Growth Modifier: 100%
+[11:32:05] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[11:32:05] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[11:32:05] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[11:32:05] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[11:32:05] [Server thread/INFO]: Sending up to 10 chunks per packet
+[11:32:05] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[11:32:05] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[11:32:05] [Server thread/INFO]: Random Lighting Updates: false
+[11:32:05] [Server thread/INFO]: Structure Info Saving: true
+[11:32:05] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[11:32:05] [Server thread/INFO]: Max TNT Explosions: 100
+[11:32:05] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[11:32:05] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[11:32:05] [Server thread/INFO]: Max Entity Collisions: 8
+[11:32:05] [Server thread/INFO]: Alternative Hopper Ticking: false
+[11:32:05] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[11:32:05] [Server thread/INFO]: Preparing start region for level 0 (Seed: -1485399287080874727)
+[11:32:06] [Server thread/INFO]: Preparing spawn area: 85%
+[11:32:06] [Server thread/INFO]: Preparing start region for level 1 (Seed: -1485399287080874727)
+[11:32:07] [Server thread/INFO]: Preparing spawn area: 72%
+[11:32:08] [Server thread/INFO]: Preparing start region for level 2 (Seed: -1485399287080874727)
+[11:32:08] [Server thread/INFO]: [Tutorial] Enabling Tutorial v1.0
+[11:32:08] [Server thread/INFO]: Plugin Tutorial v1.0 enabled
+[11:32:08] [Server thread/INFO]: [PluginAdvanced] Enabling PluginAdvanced v1.0
+[11:32:08] [Server thread/INFO]: PluginExtra v.1.0 enabled!
+[11:32:08] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[11:32:08] [Server thread/INFO]: Done (3,149s)! For help, type "help" or "?"
+[11:32:08] [User Authenticator #1/INFO]: UUID of player EinfachJul_ is 58c6adbf-1bb0-4329-9387-1abd87e90e48
+[11:32:08] [Server thread/INFO]: EinfachJul_[/127.0.0.1:61499] logged in with entity id 93 at ([world] 3.6683486463257307, 82.0, 198.17310450191343)
+[11:32:11] [Server thread/INFO]: EinfachJul_ issued server command: /fly
+[11:32:21] [Server thread/INFO]: EinfachJul_ issued server command: /gamemode 0
+[11:32:21] [Server thread/INFO]: [EinfachJul_: Set own game mode to Survival Mode]
+[11:32:24] [Server thread/INFO]: EinfachJul_ issued server command: /fly
+[11:32:36] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to PluginAdvanced v1.0
+org.bukkit.event.EventException
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:305) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.fireEvent(SimplePluginManager.java:502) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:487) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:226) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:193) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:189) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PlayerConnection.a(PlayerConnection.java:1153) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInArmAnimation.a(SourceFile:22) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInArmAnimation.a(SourceFile:8) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketHandleTask.run(SourceFile:13) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) [?:1.8.0_481]
+	at java.util.concurrent.FutureTask.run(Unknown Source) [?:1.8.0_481]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.z(MinecraftServer.java:696) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.DedicatedServer.z(DedicatedServer.java:316) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.y(MinecraftServer.java:634) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.run(MinecraftServer.java:537) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_481]
+Caused by: java.lang.NullPointerException
+	at de.julian.extra.util.Navigator.handleNavigatorOpener(Navigator.java:27) ~[?:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_481]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at java.lang.reflect.Method.invoke(Unknown Source) ~[?:1.8.0_481]
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:301) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	... 17 more
+[11:32:41] [Server thread/INFO]: EinfachJul_ issued server command: /doomsday
+[11:32:41] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m5[0;37;1ms[m
+[11:32:42] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m4[0;37;1ms[m
+[11:32:43] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m3[0;37;1ms[m
+[11:32:44] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m2[0;37;1ms[m
+[11:32:45] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m1[0;37;1ms[m
+[11:32:46] [Server thread/INFO]: [0;33;22m[21mDer Weltuntergang hat begonnen![m
+[11:32:47] [Server thread/INFO]: EinfachJul_ blew up
+[11:32:48] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to PluginAdvanced v1.0
+org.bukkit.event.EventException
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:305) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.fireEvent(SimplePluginManager.java:502) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:487) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:226) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:193) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:189) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PlayerConnection.a(PlayerConnection.java:1153) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInArmAnimation.a(SourceFile:22) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInArmAnimation.a(SourceFile:8) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketHandleTask.run(SourceFile:13) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) [?:1.8.0_481]
+	at java.util.concurrent.FutureTask.run(Unknown Source) [?:1.8.0_481]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.z(MinecraftServer.java:696) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.DedicatedServer.z(DedicatedServer.java:316) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.y(MinecraftServer.java:634) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.run(MinecraftServer.java:537) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_481]
+Caused by: java.lang.NullPointerException
+	at de.julian.extra.util.Navigator.handleNavigatorOpener(Navigator.java:27) ~[?:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_481]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at java.lang.reflect.Method.invoke(Unknown Source) ~[?:1.8.0_481]
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:301) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	... 17 more
+[11:32:52] [Server thread/INFO]: EinfachJul_ issued server command: /spawn
+[11:33:03] [Server thread/INFO]: EinfachJul_ issued server command: /heal
+[11:33:10] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to PluginAdvanced v1.0
+org.bukkit.event.EventException
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:305) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.fireEvent(SimplePluginManager.java:502) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:487) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:226) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:193) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:189) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PlayerConnection.a(PlayerConnection.java:1153) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInArmAnimation.a(SourceFile:22) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInArmAnimation.a(SourceFile:8) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketHandleTask.run(SourceFile:13) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) [?:1.8.0_481]
+	at java.util.concurrent.FutureTask.run(Unknown Source) [?:1.8.0_481]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.z(MinecraftServer.java:696) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.DedicatedServer.z(DedicatedServer.java:316) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.y(MinecraftServer.java:634) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.run(MinecraftServer.java:537) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_481]
+Caused by: java.lang.NullPointerException
+	at de.julian.extra.util.Navigator.handleNavigatorOpener(Navigator.java:27) ~[?:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_481]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at java.lang.reflect.Method.invoke(Unknown Source) ~[?:1.8.0_481]
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:301) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	... 17 more
+[11:33:15] [Server thread/INFO]: EinfachJul_ issued server command: /doomsday
+[11:33:15] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m5[0;37;1ms[m
+[11:33:16] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m4[0;37;1ms[m
+[11:33:17] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m3[0;37;1ms[m
+[11:33:18] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m2[0;37;1ms[m
+[11:33:19] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m1[0;37;1ms[m
+[11:33:20] [Server thread/INFO]: [0;33;22m[21mDer Weltuntergang hat begonnen![m
+[11:33:21] [Server thread/INFO]: EinfachJul_ blew up
+[11:33:22] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to PluginAdvanced v1.0
+org.bukkit.event.EventException
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:305) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.fireEvent(SimplePluginManager.java:502) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:487) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:226) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:193) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:189) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PlayerConnection.a(PlayerConnection.java:1153) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInArmAnimation.a(SourceFile:22) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInArmAnimation.a(SourceFile:8) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketHandleTask.run(SourceFile:13) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) [?:1.8.0_481]
+	at java.util.concurrent.FutureTask.run(Unknown Source) [?:1.8.0_481]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.z(MinecraftServer.java:696) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.DedicatedServer.z(DedicatedServer.java:316) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.y(MinecraftServer.java:634) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.run(MinecraftServer.java:537) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_481]
+Caused by: java.lang.NullPointerException
+	at de.julian.extra.util.Navigator.handleNavigatorOpener(Navigator.java:27) ~[?:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_481]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at java.lang.reflect.Method.invoke(Unknown Source) ~[?:1.8.0_481]
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:301) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	... 17 more
+[11:33:24] [Server thread/INFO]: EinfachJul_ issued server command: /spawn
+[11:33:40] [Server thread/INFO]: EinfachJul_ issued server command: /give EinfachJul_ minecraft:compass
+[11:33:40] [Server thread/INFO]: [EinfachJul_: Given [Compass] * 1 to EinfachJul_]
+[11:37:11] [Server thread/INFO]: CONSOLE: [0;31;1mPlease note that this command is not supported and may cause issues when using some plugins.[m
+[11:37:11] [Server thread/INFO]: CONSOLE: [0;31;1mIf you encounter any issues please use the /stop command to restart your server.[m
+[11:37:11] [Server thread/INFO]: Debug logging is disabled
+[11:37:11] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[11:37:11] [Server thread/INFO]: Using 4 threads for Netty based IO
+[11:37:11] [Server thread/INFO]: -------- World Settings For [world] --------
+[11:37:11] [Server thread/INFO]: Item Despawn Rate: 6000
+[11:37:11] [Server thread/INFO]: Item Merge Radius: 2.5
+[11:37:11] [Server thread/INFO]: Anti X-Ray: true
+[11:37:11] [Server thread/INFO]: 	Engine Mode: 1
+[11:37:11] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[11:37:11] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[11:37:11] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[11:37:11] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[11:37:11] [Server thread/INFO]: View Distance: 10
+[11:37:11] [Server thread/INFO]: Experience Merge Radius: 3.0
+[11:37:11] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[11:37:11] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[11:37:11] [Server thread/INFO]: Clear tick list: false
+[11:37:11] [Server thread/INFO]: Mob Spawn Range: 4
+[11:37:11] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[11:37:11] [Server thread/INFO]: Cane Growth Modifier: 100%
+[11:37:11] [Server thread/INFO]: Melon Growth Modifier: 100%
+[11:37:11] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[11:37:11] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[11:37:11] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[11:37:11] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[11:37:11] [Server thread/INFO]: Sending up to 10 chunks per packet
+[11:37:11] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[11:37:11] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[11:37:11] [Server thread/INFO]: Random Lighting Updates: false
+[11:37:11] [Server thread/INFO]: Structure Info Saving: true
+[11:37:11] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[11:37:11] [Server thread/INFO]: Max TNT Explosions: 100
+[11:37:11] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[11:37:11] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[11:37:11] [Server thread/INFO]: Max Entity Collisions: 8
+[11:37:11] [Server thread/INFO]: Alternative Hopper Ticking: false
+[11:37:11] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[11:37:11] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[11:37:11] [Server thread/INFO]: Item Despawn Rate: 6000
+[11:37:11] [Server thread/INFO]: Item Merge Radius: 2.5
+[11:37:11] [Server thread/INFO]: Anti X-Ray: true
+[11:37:11] [Server thread/INFO]: 	Engine Mode: 1
+[11:37:11] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[11:37:11] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[11:37:11] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[11:37:11] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[11:37:11] [Server thread/INFO]: View Distance: 10
+[11:37:11] [Server thread/INFO]: Experience Merge Radius: 3.0
+[11:37:11] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[11:37:11] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[11:37:11] [Server thread/INFO]: Clear tick list: false
+[11:37:11] [Server thread/INFO]: Mob Spawn Range: 4
+[11:37:11] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[11:37:11] [Server thread/INFO]: Cane Growth Modifier: 100%
+[11:37:11] [Server thread/INFO]: Melon Growth Modifier: 100%
+[11:37:11] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[11:37:11] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[11:37:11] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[11:37:11] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[11:37:11] [Server thread/INFO]: Sending up to 10 chunks per packet
+[11:37:11] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[11:37:11] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[11:37:11] [Server thread/INFO]: Random Lighting Updates: false
+[11:37:11] [Server thread/INFO]: Structure Info Saving: true
+[11:37:11] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[11:37:11] [Server thread/INFO]: Max TNT Explosions: 100
+[11:37:11] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[11:37:11] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[11:37:11] [Server thread/INFO]: Max Entity Collisions: 8
+[11:37:11] [Server thread/INFO]: Alternative Hopper Ticking: false
+[11:37:11] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[11:37:12] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[11:37:12] [Server thread/INFO]: Item Despawn Rate: 6000
+[11:37:12] [Server thread/INFO]: Item Merge Radius: 2.5
+[11:37:12] [Server thread/INFO]: Anti X-Ray: true
+[11:37:12] [Server thread/INFO]: 	Engine Mode: 1
+[11:37:12] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[11:37:12] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[11:37:12] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[11:37:12] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[11:37:12] [Server thread/INFO]: View Distance: 10
+[11:37:12] [Server thread/INFO]: Experience Merge Radius: 3.0
+[11:37:12] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[11:37:12] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[11:37:12] [Server thread/INFO]: Clear tick list: false
+[11:37:12] [Server thread/INFO]: Mob Spawn Range: 4
+[11:37:12] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[11:37:12] [Server thread/INFO]: Cane Growth Modifier: 100%
+[11:37:12] [Server thread/INFO]: Melon Growth Modifier: 100%
+[11:37:12] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[11:37:12] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[11:37:12] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[11:37:12] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[11:37:12] [Server thread/INFO]: Sending up to 10 chunks per packet
+[11:37:12] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[11:37:12] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[11:37:12] [Server thread/INFO]: Random Lighting Updates: false
+[11:37:12] [Server thread/INFO]: Structure Info Saving: true
+[11:37:12] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[11:37:12] [Server thread/INFO]: Max TNT Explosions: 100
+[11:37:12] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[11:37:12] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[11:37:12] [Server thread/INFO]: Max Entity Collisions: 8
+[11:37:12] [Server thread/INFO]: Alternative Hopper Ticking: false
+[11:37:12] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[11:37:12] [Server thread/INFO]: [PluginAdvanced] Disabling PluginAdvanced v1.0
+[11:37:12] [Server thread/INFO]: [Tutorial] Disabling Tutorial v1.0
+[11:37:12] [Server thread/INFO]: [Tutorial] Loading Tutorial v1.0
+[11:37:12] [Server thread/INFO]: [PluginAdvanced] Loading PluginAdvanced v1.0
+[11:37:12] [Server thread/INFO]: [Tutorial] Enabling Tutorial v1.0
+[11:37:12] [Server thread/INFO]: Plugin Tutorial v1.0 enabled
+[11:37:12] [Server thread/INFO]: [PluginAdvanced] Enabling PluginAdvanced v1.0
+[11:37:12] [Server thread/INFO]: PluginExtra v.1.0 enabled!
+[11:37:12] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[11:37:12] [Server thread/INFO]: CONSOLE: [0;32;1mReload complete.[m
+[11:37:20] [Server thread/INFO]: EinfachJul_ issued server command: /doomsday
+[11:37:20] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m5[0;37;1ms[m
+[11:37:21] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m4[0;37;1ms[m
+[11:37:22] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m3[0;37;1ms[m
+[11:37:23] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m2[0;37;1ms[m
+[11:37:24] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m1[0;37;1ms[m
+[11:37:25] [Server thread/INFO]: [0;33;22m[21mDer Weltuntergang hat begonnen![m
+[11:37:25] [Server thread/INFO]: EinfachJul_ blew up
+[11:37:37] [Server thread/INFO]: EinfachJul_ issued server command: /doomsday
+[11:37:37] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m5[0;37;1ms[m
+[11:37:38] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m4[0;37;1ms[m
+[11:37:39] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m3[0;37;1ms[m
+[11:37:40] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m2[0;37;1ms[m
+[11:37:41] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m1[0;37;1ms[m
+[11:37:42] [Server thread/INFO]: [0;33;22m[21mDer Weltuntergang hat begonnen![m
+[11:37:42] [Server thread/INFO]: EinfachJul_ blew up
+[11:38:04] [Server thread/INFO]: EinfachJul_ issued server command: /spawn
+[11:38:08] [Server thread/INFO]: EinfachJul_ issued server command: /rl
+[11:38:08] [Server thread/INFO]: EinfachJul_: [0;31;1mPlease note that this command is not supported and may cause issues when using some plugins.[m
+[11:38:08] [Server thread/INFO]: EinfachJul_: [0;31;1mIf you encounter any issues please use the /stop command to restart your server.[m
+[11:38:08] [Server thread/INFO]: Debug logging is disabled
+[11:38:08] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[11:38:08] [Server thread/INFO]: Using 4 threads for Netty based IO
+[11:38:08] [Server thread/INFO]: -------- World Settings For [world] --------
+[11:38:08] [Server thread/INFO]: Item Despawn Rate: 6000
+[11:38:08] [Server thread/INFO]: Item Merge Radius: 2.5
+[11:38:08] [Server thread/INFO]: Anti X-Ray: true
+[11:38:08] [Server thread/INFO]: 	Engine Mode: 1
+[11:38:08] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[11:38:08] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[11:38:08] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[11:38:08] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[11:38:08] [Server thread/INFO]: View Distance: 10
+[11:38:08] [Server thread/INFO]: Experience Merge Radius: 3.0
+[11:38:08] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[11:38:08] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[11:38:08] [Server thread/INFO]: Clear tick list: false
+[11:38:08] [Server thread/INFO]: Mob Spawn Range: 4
+[11:38:08] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[11:38:08] [Server thread/INFO]: Cane Growth Modifier: 100%
+[11:38:08] [Server thread/INFO]: Melon Growth Modifier: 100%
+[11:38:08] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[11:38:08] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[11:38:08] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[11:38:08] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[11:38:08] [Server thread/INFO]: Sending up to 10 chunks per packet
+[11:38:08] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[11:38:08] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[11:38:08] [Server thread/INFO]: Random Lighting Updates: false
+[11:38:08] [Server thread/INFO]: Structure Info Saving: true
+[11:38:08] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[11:38:08] [Server thread/INFO]: Max TNT Explosions: 100
+[11:38:08] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[11:38:08] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[11:38:08] [Server thread/INFO]: Max Entity Collisions: 8
+[11:38:08] [Server thread/INFO]: Alternative Hopper Ticking: false
+[11:38:08] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[11:38:08] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[11:38:08] [Server thread/INFO]: Item Despawn Rate: 6000
+[11:38:08] [Server thread/INFO]: Item Merge Radius: 2.5
+[11:38:08] [Server thread/INFO]: Anti X-Ray: true
+[11:38:08] [Server thread/INFO]: 	Engine Mode: 1
+[11:38:08] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[11:38:08] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[11:38:08] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[11:38:08] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[11:38:08] [Server thread/INFO]: View Distance: 10
+[11:38:08] [Server thread/INFO]: Experience Merge Radius: 3.0
+[11:38:08] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[11:38:08] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[11:38:08] [Server thread/INFO]: Clear tick list: false
+[11:38:08] [Server thread/INFO]: Mob Spawn Range: 4
+[11:38:08] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[11:38:08] [Server thread/INFO]: Cane Growth Modifier: 100%
+[11:38:08] [Server thread/INFO]: Melon Growth Modifier: 100%
+[11:38:08] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[11:38:08] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[11:38:08] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[11:38:08] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[11:38:08] [Server thread/INFO]: Sending up to 10 chunks per packet
+[11:38:08] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[11:38:08] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[11:38:08] [Server thread/INFO]: Random Lighting Updates: false
+[11:38:08] [Server thread/INFO]: Structure Info Saving: true
+[11:38:08] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[11:38:08] [Server thread/INFO]: Max TNT Explosions: 100
+[11:38:08] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[11:38:08] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[11:38:08] [Server thread/INFO]: Max Entity Collisions: 8
+[11:38:08] [Server thread/INFO]: Alternative Hopper Ticking: false
+[11:38:08] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[11:38:08] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[11:38:08] [Server thread/INFO]: Item Despawn Rate: 6000
+[11:38:08] [Server thread/INFO]: Item Merge Radius: 2.5
+[11:38:08] [Server thread/INFO]: Anti X-Ray: true
+[11:38:08] [Server thread/INFO]: 	Engine Mode: 1
+[11:38:08] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[11:38:08] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[11:38:08] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[11:38:08] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[11:38:08] [Server thread/INFO]: View Distance: 10
+[11:38:08] [Server thread/INFO]: Experience Merge Radius: 3.0
+[11:38:08] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[11:38:08] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[11:38:08] [Server thread/INFO]: Clear tick list: false
+[11:38:08] [Server thread/INFO]: Mob Spawn Range: 4
+[11:38:08] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[11:38:08] [Server thread/INFO]: Cane Growth Modifier: 100%
+[11:38:08] [Server thread/INFO]: Melon Growth Modifier: 100%
+[11:38:08] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[11:38:08] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[11:38:08] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[11:38:08] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[11:38:08] [Server thread/INFO]: Sending up to 10 chunks per packet
+[11:38:08] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[11:38:08] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[11:38:08] [Server thread/INFO]: Random Lighting Updates: false
+[11:38:08] [Server thread/INFO]: Structure Info Saving: true
+[11:38:08] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[11:38:08] [Server thread/INFO]: Max TNT Explosions: 100
+[11:38:08] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[11:38:08] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[11:38:08] [Server thread/INFO]: Max Entity Collisions: 8
+[11:38:08] [Server thread/INFO]: Alternative Hopper Ticking: false
+[11:38:08] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[11:38:08] [Server thread/INFO]: [PluginAdvanced] Disabling PluginAdvanced v1.0
+[11:38:08] [Server thread/INFO]: [Tutorial] Disabling Tutorial v1.0
+[11:38:08] [Server thread/INFO]: [Tutorial] Loading Tutorial v1.0
+[11:38:08] [Server thread/INFO]: [PluginAdvanced] Loading PluginAdvanced v1.0
+[11:38:08] [Server thread/INFO]: [Tutorial] Enabling Tutorial v1.0
+[11:38:08] [Server thread/INFO]: Plugin Tutorial v1.0 enabled
+[11:38:08] [Server thread/INFO]: [PluginAdvanced] Enabling PluginAdvanced v1.0
+[11:38:08] [Server thread/INFO]: PluginExtra v.1.0 enabled!
+[11:38:08] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[11:38:08] [Server thread/INFO]: EinfachJul_: [0;32;1mReload complete.[m
+[11:38:16] [Server thread/INFO]: EinfachJul_ issued server command: /doomsday
+[11:38:16] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m5[0;37;1ms[m
+[11:38:17] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m4[0;37;1ms[m
+[11:38:18] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m3[0;37;1ms[m
+[11:38:19] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m2[0;37;1ms[m
+[11:38:20] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m1[0;37;1ms[m
+[11:38:21] [Server thread/INFO]: [0;33;22m[21mDer Weltuntergang hat begonnen![m
+[11:46:16] [Server thread/INFO]: EinfachJul_ issued server command: /rl
+[11:46:16] [Server thread/INFO]: EinfachJul_: [0;31;1mPlease note that this command is not supported and may cause issues when using some plugins.[m
+[11:46:16] [Server thread/INFO]: EinfachJul_: [0;31;1mIf you encounter any issues please use the /stop command to restart your server.[m
+[11:46:16] [Server thread/INFO]: Debug logging is disabled
+[11:46:16] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[11:46:16] [Server thread/INFO]: Using 4 threads for Netty based IO
+[11:46:16] [Server thread/INFO]: -------- World Settings For [world] --------
+[11:46:16] [Server thread/INFO]: Item Despawn Rate: 6000
+[11:46:16] [Server thread/INFO]: Item Merge Radius: 2.5
+[11:46:16] [Server thread/INFO]: Anti X-Ray: true
+[11:46:16] [Server thread/INFO]: 	Engine Mode: 1
+[11:46:16] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[11:46:16] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[11:46:16] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[11:46:16] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[11:46:16] [Server thread/INFO]: View Distance: 10
+[11:46:16] [Server thread/INFO]: Experience Merge Radius: 3.0
+[11:46:16] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[11:46:16] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[11:46:16] [Server thread/INFO]: Clear tick list: false
+[11:46:16] [Server thread/INFO]: Mob Spawn Range: 4
+[11:46:16] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[11:46:16] [Server thread/INFO]: Cane Growth Modifier: 100%
+[11:46:16] [Server thread/INFO]: Melon Growth Modifier: 100%
+[11:46:16] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[11:46:16] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[11:46:16] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[11:46:16] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[11:46:16] [Server thread/INFO]: Sending up to 10 chunks per packet
+[11:46:16] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[11:46:16] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[11:46:16] [Server thread/INFO]: Random Lighting Updates: false
+[11:46:16] [Server thread/INFO]: Structure Info Saving: true
+[11:46:16] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[11:46:16] [Server thread/INFO]: Max TNT Explosions: 100
+[11:46:16] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[11:46:16] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[11:46:16] [Server thread/INFO]: Max Entity Collisions: 8
+[11:46:16] [Server thread/INFO]: Alternative Hopper Ticking: false
+[11:46:16] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[11:46:16] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[11:46:16] [Server thread/INFO]: Item Despawn Rate: 6000
+[11:46:16] [Server thread/INFO]: Item Merge Radius: 2.5
+[11:46:16] [Server thread/INFO]: Anti X-Ray: true
+[11:46:16] [Server thread/INFO]: 	Engine Mode: 1
+[11:46:16] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[11:46:16] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[11:46:16] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[11:46:16] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[11:46:16] [Server thread/INFO]: View Distance: 10
+[11:46:16] [Server thread/INFO]: Experience Merge Radius: 3.0
+[11:46:16] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[11:46:16] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[11:46:16] [Server thread/INFO]: Clear tick list: false
+[11:46:16] [Server thread/INFO]: Mob Spawn Range: 4
+[11:46:16] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[11:46:16] [Server thread/INFO]: Cane Growth Modifier: 100%
+[11:46:16] [Server thread/INFO]: Melon Growth Modifier: 100%
+[11:46:16] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[11:46:16] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[11:46:16] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[11:46:16] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[11:46:16] [Server thread/INFO]: Sending up to 10 chunks per packet
+[11:46:16] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[11:46:16] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[11:46:16] [Server thread/INFO]: Random Lighting Updates: false
+[11:46:16] [Server thread/INFO]: Structure Info Saving: true
+[11:46:16] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[11:46:16] [Server thread/INFO]: Max TNT Explosions: 100
+[11:46:16] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[11:46:16] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[11:46:16] [Server thread/INFO]: Max Entity Collisions: 8
+[11:46:16] [Server thread/INFO]: Alternative Hopper Ticking: false
+[11:46:16] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[11:46:16] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[11:46:16] [Server thread/INFO]: Item Despawn Rate: 6000
+[11:46:16] [Server thread/INFO]: Item Merge Radius: 2.5
+[11:46:16] [Server thread/INFO]: Anti X-Ray: true
+[11:46:16] [Server thread/INFO]: 	Engine Mode: 1
+[11:46:16] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[11:46:16] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[11:46:16] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[11:46:16] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[11:46:16] [Server thread/INFO]: View Distance: 10
+[11:46:16] [Server thread/INFO]: Experience Merge Radius: 3.0
+[11:46:16] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[11:46:16] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[11:46:16] [Server thread/INFO]: Clear tick list: false
+[11:46:16] [Server thread/INFO]: Mob Spawn Range: 4
+[11:46:16] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[11:46:16] [Server thread/INFO]: Cane Growth Modifier: 100%
+[11:46:16] [Server thread/INFO]: Melon Growth Modifier: 100%
+[11:46:16] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[11:46:16] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[11:46:16] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[11:46:16] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[11:46:16] [Server thread/INFO]: Sending up to 10 chunks per packet
+[11:46:16] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[11:46:16] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[11:46:16] [Server thread/INFO]: Random Lighting Updates: false
+[11:46:16] [Server thread/INFO]: Structure Info Saving: true
+[11:46:16] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[11:46:16] [Server thread/INFO]: Max TNT Explosions: 100
+[11:46:16] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[11:46:16] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[11:46:16] [Server thread/INFO]: Max Entity Collisions: 8
+[11:46:16] [Server thread/INFO]: Alternative Hopper Ticking: false
+[11:46:16] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[11:46:16] [Server thread/INFO]: [PluginAdvanced] Disabling PluginAdvanced v1.0
+[11:46:16] [Server thread/INFO]: [Tutorial] Disabling Tutorial v1.0
+[11:46:16] [Server thread/INFO]: [Tutorial] Loading Tutorial v1.0
+[11:46:16] [Server thread/INFO]: [PluginAdvanced] Loading PluginAdvanced v1.0
+[11:46:16] [Server thread/INFO]: [Tutorial] Enabling Tutorial v1.0
+[11:46:16] [Server thread/INFO]: Plugin Tutorial v1.0 enabled
+[11:46:16] [Server thread/INFO]: [PluginAdvanced] Enabling PluginAdvanced v1.0
+[11:46:16] [Server thread/INFO]: PluginExtra v.1.0 enabled!
+[11:46:16] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[11:46:16] [Server thread/INFO]: EinfachJul_: [0;32;1mReload complete.[m
+[11:46:21] [Server thread/INFO]: EinfachJul_ issued server command: /doomsday
+[11:46:21] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m5[0;37;1ms[m
+[11:46:22] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m4[0;37;1ms[m
+[11:46:23] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m3[0;37;1ms[m
+[11:46:24] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m2[0;37;1ms[m
+[11:46:25] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m1[0;37;1ms[m
+[11:46:26] [Server thread/INFO]: [0;33;22m[21mDer Weltuntergang hat begonnen![m
+[11:46:28] [Server thread/INFO]: EinfachJul_ blew up
+[11:46:31] [Server thread/INFO]: EinfachJul_ blew up
+[11:46:32] [Server thread/INFO]: EinfachJul_ blew up
+[11:46:35] [Server thread/INFO]: EinfachJul_ blew up
+[11:46:41] [Server thread/INFO]: EinfachJul_ issued server command: /spawn
+[11:47:51] [Server thread/INFO]: EinfachJul_ issued server command: /rl
+[11:47:51] [Server thread/INFO]: EinfachJul_: [0;31;1mPlease note that this command is not supported and may cause issues when using some plugins.[m
+[11:47:51] [Server thread/INFO]: EinfachJul_: [0;31;1mIf you encounter any issues please use the /stop command to restart your server.[m
+[11:47:51] [Server thread/INFO]: Debug logging is disabled
+[11:47:51] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[11:47:51] [Server thread/INFO]: Using 4 threads for Netty based IO
+[11:47:51] [Server thread/INFO]: -------- World Settings For [world] --------
+[11:47:51] [Server thread/INFO]: Item Despawn Rate: 6000
+[11:47:51] [Server thread/INFO]: Item Merge Radius: 2.5
+[11:47:51] [Server thread/INFO]: Anti X-Ray: true
+[11:47:51] [Server thread/INFO]: 	Engine Mode: 1
+[11:47:51] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[11:47:51] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[11:47:51] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[11:47:51] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[11:47:51] [Server thread/INFO]: View Distance: 10
+[11:47:51] [Server thread/INFO]: Experience Merge Radius: 3.0
+[11:47:51] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[11:47:51] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[11:47:51] [Server thread/INFO]: Clear tick list: false
+[11:47:51] [Server thread/INFO]: Mob Spawn Range: 4
+[11:47:51] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[11:47:51] [Server thread/INFO]: Cane Growth Modifier: 100%
+[11:47:51] [Server thread/INFO]: Melon Growth Modifier: 100%
+[11:47:51] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[11:47:51] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[11:47:51] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[11:47:51] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[11:47:51] [Server thread/INFO]: Sending up to 10 chunks per packet
+[11:47:51] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[11:47:51] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[11:47:51] [Server thread/INFO]: Random Lighting Updates: false
+[11:47:51] [Server thread/INFO]: Structure Info Saving: true
+[11:47:51] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[11:47:51] [Server thread/INFO]: Max TNT Explosions: 100
+[11:47:51] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[11:47:51] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[11:47:51] [Server thread/INFO]: Max Entity Collisions: 8
+[11:47:51] [Server thread/INFO]: Alternative Hopper Ticking: false
+[11:47:51] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[11:47:51] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[11:47:51] [Server thread/INFO]: Item Despawn Rate: 6000
+[11:47:51] [Server thread/INFO]: Item Merge Radius: 2.5
+[11:47:51] [Server thread/INFO]: Anti X-Ray: true
+[11:47:51] [Server thread/INFO]: 	Engine Mode: 1
+[11:47:51] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[11:47:51] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[11:47:51] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[11:47:51] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[11:47:51] [Server thread/INFO]: View Distance: 10
+[11:47:51] [Server thread/INFO]: Experience Merge Radius: 3.0
+[11:47:51] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[11:47:51] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[11:47:51] [Server thread/INFO]: Clear tick list: false
+[11:47:51] [Server thread/INFO]: Mob Spawn Range: 4
+[11:47:51] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[11:47:51] [Server thread/INFO]: Cane Growth Modifier: 100%
+[11:47:51] [Server thread/INFO]: Melon Growth Modifier: 100%
+[11:47:51] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[11:47:51] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[11:47:51] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[11:47:51] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[11:47:51] [Server thread/INFO]: Sending up to 10 chunks per packet
+[11:47:51] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[11:47:51] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[11:47:51] [Server thread/INFO]: Random Lighting Updates: false
+[11:47:51] [Server thread/INFO]: Structure Info Saving: true
+[11:47:51] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[11:47:51] [Server thread/INFO]: Max TNT Explosions: 100
+[11:47:51] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[11:47:51] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[11:47:51] [Server thread/INFO]: Max Entity Collisions: 8
+[11:47:51] [Server thread/INFO]: Alternative Hopper Ticking: false
+[11:47:51] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[11:47:51] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[11:47:51] [Server thread/INFO]: Item Despawn Rate: 6000
+[11:47:51] [Server thread/INFO]: Item Merge Radius: 2.5
+[11:47:51] [Server thread/INFO]: Anti X-Ray: true
+[11:47:51] [Server thread/INFO]: 	Engine Mode: 1
+[11:47:51] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[11:47:51] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[11:47:51] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[11:47:51] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[11:47:51] [Server thread/INFO]: View Distance: 10
+[11:47:51] [Server thread/INFO]: Experience Merge Radius: 3.0
+[11:47:51] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[11:47:51] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[11:47:51] [Server thread/INFO]: Clear tick list: false
+[11:47:51] [Server thread/INFO]: Mob Spawn Range: 4
+[11:47:51] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[11:47:51] [Server thread/INFO]: Cane Growth Modifier: 100%
+[11:47:51] [Server thread/INFO]: Melon Growth Modifier: 100%
+[11:47:51] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[11:47:51] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[11:47:51] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[11:47:51] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[11:47:51] [Server thread/INFO]: Sending up to 10 chunks per packet
+[11:47:51] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[11:47:51] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[11:47:51] [Server thread/INFO]: Random Lighting Updates: false
+[11:47:51] [Server thread/INFO]: Structure Info Saving: true
+[11:47:51] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[11:47:51] [Server thread/INFO]: Max TNT Explosions: 100
+[11:47:51] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[11:47:51] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[11:47:51] [Server thread/INFO]: Max Entity Collisions: 8
+[11:47:51] [Server thread/INFO]: Alternative Hopper Ticking: false
+[11:47:51] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[11:47:51] [Server thread/INFO]: [PluginAdvanced] Disabling PluginAdvanced v1.0
+[11:47:51] [Server thread/INFO]: [Tutorial] Disabling Tutorial v1.0
+[11:47:51] [Server thread/INFO]: [Tutorial] Loading Tutorial v1.0
+[11:47:51] [Server thread/INFO]: [PluginAdvanced] Loading PluginAdvanced v1.0
+[11:47:51] [Server thread/INFO]: [Tutorial] Enabling Tutorial v1.0
+[11:47:51] [Server thread/INFO]: Plugin Tutorial v1.0 enabled
+[11:47:51] [Server thread/INFO]: [PluginAdvanced] Enabling PluginAdvanced v1.0
+[11:47:51] [Server thread/INFO]: PluginExtra v.1.0 enabled!
+[11:47:51] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[11:47:51] [Server thread/INFO]: EinfachJul_: [0;32;1mReload complete.[m
+[11:47:54] [Server thread/INFO]: EinfachJul_ issued server command: /doomsday
+[11:47:54] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m5[0;37;1ms[m
+[11:47:55] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m4[0;37;1ms[m
+[11:47:56] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m3[0;37;1ms[m
+[11:47:57] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m2[0;37;1ms[m
+[11:47:58] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m1[0;37;1ms[m
+[11:47:59] [Server thread/INFO]: [0;33;22m[21mDer Weltuntergang hat begonnen![m
+[11:48:00] [Server thread/INFO]: EinfachJul_ blew up
+[11:48:19] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to PluginAdvanced v1.0
+org.bukkit.event.EventException
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:305) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.fireEvent(SimplePluginManager.java:502) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:487) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:226) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:193) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:189) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PlayerConnection.a(PlayerConnection.java:1153) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInArmAnimation.a(SourceFile:22) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInArmAnimation.a(SourceFile:8) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketHandleTask.run(SourceFile:13) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) [?:1.8.0_481]
+	at java.util.concurrent.FutureTask.run(Unknown Source) [?:1.8.0_481]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.z(MinecraftServer.java:696) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.DedicatedServer.z(DedicatedServer.java:316) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.y(MinecraftServer.java:634) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.run(MinecraftServer.java:537) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_481]
+Caused by: java.lang.NullPointerException
+	at de.julian.extra.util.Navigator.handleNavigatorOpener(Navigator.java:27) ~[?:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_481]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at java.lang.reflect.Method.invoke(Unknown Source) ~[?:1.8.0_481]
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:301) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	... 17 more
+[11:48:30] [Server thread/INFO]: EinfachJul_ issued server command: /gamemode 1
+[11:48:30] [Server thread/INFO]: [EinfachJul_: Set own game mode to Creative Mode]
+[11:48:34] [Server thread/INFO]: EinfachJul_ issued server command: /rl
+[11:48:34] [Server thread/INFO]: EinfachJul_: [0;31;1mPlease note that this command is not supported and may cause issues when using some plugins.[m
+[11:48:34] [Server thread/INFO]: EinfachJul_: [0;31;1mIf you encounter any issues please use the /stop command to restart your server.[m
+[11:48:34] [Server thread/INFO]: Debug logging is disabled
+[11:48:34] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[11:48:34] [Server thread/INFO]: Using 4 threads for Netty based IO
+[11:48:34] [Server thread/INFO]: -------- World Settings For [world] --------
+[11:48:34] [Server thread/INFO]: Item Despawn Rate: 6000
+[11:48:34] [Server thread/INFO]: Item Merge Radius: 2.5
+[11:48:34] [Server thread/INFO]: Anti X-Ray: true
+[11:48:34] [Server thread/INFO]: 	Engine Mode: 1
+[11:48:34] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[11:48:34] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[11:48:34] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[11:48:34] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[11:48:34] [Server thread/INFO]: View Distance: 10
+[11:48:34] [Server thread/INFO]: Experience Merge Radius: 3.0
+[11:48:34] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[11:48:34] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[11:48:34] [Server thread/INFO]: Clear tick list: false
+[11:48:34] [Server thread/INFO]: Mob Spawn Range: 4
+[11:48:34] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[11:48:34] [Server thread/INFO]: Cane Growth Modifier: 100%
+[11:48:34] [Server thread/INFO]: Melon Growth Modifier: 100%
+[11:48:34] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[11:48:34] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[11:48:34] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[11:48:34] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[11:48:34] [Server thread/INFO]: Sending up to 10 chunks per packet
+[11:48:34] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[11:48:34] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[11:48:34] [Server thread/INFO]: Random Lighting Updates: false
+[11:48:34] [Server thread/INFO]: Structure Info Saving: true
+[11:48:34] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[11:48:34] [Server thread/INFO]: Max TNT Explosions: 100
+[11:48:34] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[11:48:34] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[11:48:34] [Server thread/INFO]: Max Entity Collisions: 8
+[11:48:34] [Server thread/INFO]: Alternative Hopper Ticking: false
+[11:48:34] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[11:48:34] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[11:48:34] [Server thread/INFO]: Item Despawn Rate: 6000
+[11:48:34] [Server thread/INFO]: Item Merge Radius: 2.5
+[11:48:34] [Server thread/INFO]: Anti X-Ray: true
+[11:48:34] [Server thread/INFO]: 	Engine Mode: 1
+[11:48:34] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[11:48:34] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[11:48:34] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[11:48:34] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[11:48:34] [Server thread/INFO]: View Distance: 10
+[11:48:34] [Server thread/INFO]: Experience Merge Radius: 3.0
+[11:48:34] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[11:48:34] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[11:48:34] [Server thread/INFO]: Clear tick list: false
+[11:48:34] [Server thread/INFO]: Mob Spawn Range: 4
+[11:48:34] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[11:48:34] [Server thread/INFO]: Cane Growth Modifier: 100%
+[11:48:34] [Server thread/INFO]: Melon Growth Modifier: 100%
+[11:48:34] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[11:48:34] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[11:48:34] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[11:48:34] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[11:48:34] [Server thread/INFO]: Sending up to 10 chunks per packet
+[11:48:34] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[11:48:34] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[11:48:34] [Server thread/INFO]: Random Lighting Updates: false
+[11:48:34] [Server thread/INFO]: Structure Info Saving: true
+[11:48:34] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[11:48:34] [Server thread/INFO]: Max TNT Explosions: 100
+[11:48:34] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[11:48:34] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[11:48:34] [Server thread/INFO]: Max Entity Collisions: 8
+[11:48:34] [Server thread/INFO]: Alternative Hopper Ticking: false
+[11:48:34] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[11:48:34] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[11:48:34] [Server thread/INFO]: Item Despawn Rate: 6000
+[11:48:34] [Server thread/INFO]: Item Merge Radius: 2.5
+[11:48:34] [Server thread/INFO]: Anti X-Ray: true
+[11:48:34] [Server thread/INFO]: 	Engine Mode: 1
+[11:48:34] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[11:48:34] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[11:48:34] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[11:48:34] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[11:48:34] [Server thread/INFO]: View Distance: 10
+[11:48:34] [Server thread/INFO]: Experience Merge Radius: 3.0
+[11:48:34] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[11:48:34] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[11:48:34] [Server thread/INFO]: Clear tick list: false
+[11:48:34] [Server thread/INFO]: Mob Spawn Range: 4
+[11:48:34] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[11:48:34] [Server thread/INFO]: Cane Growth Modifier: 100%
+[11:48:34] [Server thread/INFO]: Melon Growth Modifier: 100%
+[11:48:34] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[11:48:34] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[11:48:34] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[11:48:34] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[11:48:34] [Server thread/INFO]: Sending up to 10 chunks per packet
+[11:48:34] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[11:48:34] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[11:48:34] [Server thread/INFO]: Random Lighting Updates: false
+[11:48:34] [Server thread/INFO]: Structure Info Saving: true
+[11:48:34] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[11:48:34] [Server thread/INFO]: Max TNT Explosions: 100
+[11:48:34] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[11:48:34] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[11:48:34] [Server thread/INFO]: Max Entity Collisions: 8
+[11:48:34] [Server thread/INFO]: Alternative Hopper Ticking: false
+[11:48:34] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[11:48:34] [Server thread/INFO]: [PluginAdvanced] Disabling PluginAdvanced v1.0
+[11:48:34] [Server thread/INFO]: [Tutorial] Disabling Tutorial v1.0
+[11:48:34] [Server thread/INFO]: [Tutorial] Loading Tutorial v1.0
+[11:48:34] [Server thread/INFO]: [PluginAdvanced] Loading PluginAdvanced v1.0
+[11:48:34] [Server thread/INFO]: [Tutorial] Enabling Tutorial v1.0
+[11:48:34] [Server thread/INFO]: Plugin Tutorial v1.0 enabled
+[11:48:34] [Server thread/INFO]: [PluginAdvanced] Enabling PluginAdvanced v1.0
+[11:48:34] [Server thread/INFO]: PluginExtra v.1.0 enabled!
+[11:48:34] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[11:48:34] [Server thread/INFO]: EinfachJul_: [0;32;1mReload complete.[m
+[11:48:37] [Server thread/INFO]: EinfachJul_ issued server command: /doomsday
+[11:48:37] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m5[0;37;1ms[m
+[11:48:38] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m4[0;37;1ms[m
+[11:48:39] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m3[0;37;1ms[m
+[11:48:40] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m2[0;37;1ms[m
+[11:48:41] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m1[0;37;1ms[m
+[11:48:42] [Server thread/INFO]: [0;33;22m[21mDer Weltuntergang hat begonnen![m
+[11:49:36] [Server thread/INFO]: EinfachJul_ issued server command: /rl
+[11:49:36] [Server thread/INFO]: EinfachJul_: [0;31;1mPlease note that this command is not supported and may cause issues when using some plugins.[m
+[11:49:36] [Server thread/INFO]: EinfachJul_: [0;31;1mIf you encounter any issues please use the /stop command to restart your server.[m
+[11:49:36] [Server thread/INFO]: Debug logging is disabled
+[11:49:36] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[11:49:36] [Server thread/INFO]: Using 4 threads for Netty based IO
+[11:49:36] [Server thread/INFO]: -------- World Settings For [world] --------
+[11:49:36] [Server thread/INFO]: Item Despawn Rate: 6000
+[11:49:36] [Server thread/INFO]: Item Merge Radius: 2.5
+[11:49:36] [Server thread/INFO]: Anti X-Ray: true
+[11:49:36] [Server thread/INFO]: 	Engine Mode: 1
+[11:49:36] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[11:49:36] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[11:49:36] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[11:49:36] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[11:49:36] [Server thread/INFO]: View Distance: 10
+[11:49:36] [Server thread/INFO]: Experience Merge Radius: 3.0
+[11:49:36] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[11:49:36] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[11:49:36] [Server thread/INFO]: Clear tick list: false
+[11:49:36] [Server thread/INFO]: Mob Spawn Range: 4
+[11:49:36] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[11:49:36] [Server thread/INFO]: Cane Growth Modifier: 100%
+[11:49:36] [Server thread/INFO]: Melon Growth Modifier: 100%
+[11:49:36] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[11:49:36] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[11:49:36] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[11:49:36] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[11:49:36] [Server thread/INFO]: Sending up to 10 chunks per packet
+[11:49:36] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[11:49:36] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[11:49:36] [Server thread/INFO]: Random Lighting Updates: false
+[11:49:36] [Server thread/INFO]: Structure Info Saving: true
+[11:49:36] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[11:49:36] [Server thread/INFO]: Max TNT Explosions: 100
+[11:49:36] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[11:49:36] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[11:49:36] [Server thread/INFO]: Max Entity Collisions: 8
+[11:49:36] [Server thread/INFO]: Alternative Hopper Ticking: false
+[11:49:36] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[11:49:36] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[11:49:36] [Server thread/INFO]: Item Despawn Rate: 6000
+[11:49:36] [Server thread/INFO]: Item Merge Radius: 2.5
+[11:49:36] [Server thread/INFO]: Anti X-Ray: true
+[11:49:36] [Server thread/INFO]: 	Engine Mode: 1
+[11:49:36] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[11:49:36] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[11:49:36] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[11:49:36] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[11:49:36] [Server thread/INFO]: View Distance: 10
+[11:49:36] [Server thread/INFO]: Experience Merge Radius: 3.0
+[11:49:36] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[11:49:36] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[11:49:36] [Server thread/INFO]: Clear tick list: false
+[11:49:36] [Server thread/INFO]: Mob Spawn Range: 4
+[11:49:36] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[11:49:36] [Server thread/INFO]: Cane Growth Modifier: 100%
+[11:49:36] [Server thread/INFO]: Melon Growth Modifier: 100%
+[11:49:36] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[11:49:36] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[11:49:36] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[11:49:36] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[11:49:36] [Server thread/INFO]: Sending up to 10 chunks per packet
+[11:49:36] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[11:49:36] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[11:49:36] [Server thread/INFO]: Random Lighting Updates: false
+[11:49:36] [Server thread/INFO]: Structure Info Saving: true
+[11:49:36] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[11:49:36] [Server thread/INFO]: Max TNT Explosions: 100
+[11:49:36] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[11:49:36] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[11:49:36] [Server thread/INFO]: Max Entity Collisions: 8
+[11:49:36] [Server thread/INFO]: Alternative Hopper Ticking: false
+[11:49:36] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[11:49:36] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[11:49:36] [Server thread/INFO]: Item Despawn Rate: 6000
+[11:49:36] [Server thread/INFO]: Item Merge Radius: 2.5
+[11:49:36] [Server thread/INFO]: Anti X-Ray: true
+[11:49:36] [Server thread/INFO]: 	Engine Mode: 1
+[11:49:36] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[11:49:36] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[11:49:36] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[11:49:36] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[11:49:36] [Server thread/INFO]: View Distance: 10
+[11:49:36] [Server thread/INFO]: Experience Merge Radius: 3.0
+[11:49:36] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[11:49:36] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[11:49:36] [Server thread/INFO]: Clear tick list: false
+[11:49:36] [Server thread/INFO]: Mob Spawn Range: 4
+[11:49:36] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[11:49:36] [Server thread/INFO]: Cane Growth Modifier: 100%
+[11:49:36] [Server thread/INFO]: Melon Growth Modifier: 100%
+[11:49:36] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[11:49:36] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[11:49:36] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[11:49:36] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[11:49:36] [Server thread/INFO]: Sending up to 10 chunks per packet
+[11:49:36] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[11:49:36] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[11:49:36] [Server thread/INFO]: Random Lighting Updates: false
+[11:49:36] [Server thread/INFO]: Structure Info Saving: true
+[11:49:36] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[11:49:36] [Server thread/INFO]: Max TNT Explosions: 100
+[11:49:36] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[11:49:36] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[11:49:36] [Server thread/INFO]: Max Entity Collisions: 8
+[11:49:36] [Server thread/INFO]: Alternative Hopper Ticking: false
+[11:49:36] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[11:49:36] [Server thread/INFO]: [PluginAdvanced] Disabling PluginAdvanced v1.0
+[11:49:36] [Server thread/INFO]: [Tutorial] Disabling Tutorial v1.0
+[11:49:36] [Server thread/INFO]: [Tutorial] Loading Tutorial v1.0
+[11:49:36] [Server thread/INFO]: [PluginAdvanced] Loading PluginAdvanced v1.0
+[11:49:36] [Server thread/INFO]: [Tutorial] Enabling Tutorial v1.0
+[11:49:36] [Server thread/INFO]: Plugin Tutorial v1.0 enabled
+[11:49:36] [Server thread/INFO]: [PluginAdvanced] Enabling PluginAdvanced v1.0
+[11:49:36] [Server thread/INFO]: PluginExtra v.1.0 enabled!
+[11:49:36] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[11:49:36] [Server thread/INFO]: EinfachJul_: [0;32;1mReload complete.[m
+[11:49:40] [Server thread/INFO]: EinfachJul_ issued server command: /rl
+[11:49:40] [Server thread/INFO]: EinfachJul_: [0;31;1mPlease note that this command is not supported and may cause issues when using some plugins.[m
+[11:49:40] [Server thread/INFO]: EinfachJul_: [0;31;1mIf you encounter any issues please use the /stop command to restart your server.[m
+[11:49:40] [Server thread/INFO]: Debug logging is disabled
+[11:49:40] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[11:49:40] [Server thread/INFO]: Using 4 threads for Netty based IO
+[11:49:40] [Server thread/INFO]: -------- World Settings For [world] --------
+[11:49:40] [Server thread/INFO]: Item Despawn Rate: 6000
+[11:49:40] [Server thread/INFO]: Item Merge Radius: 2.5
+[11:49:40] [Server thread/INFO]: Anti X-Ray: true
+[11:49:40] [Server thread/INFO]: 	Engine Mode: 1
+[11:49:40] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[11:49:40] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[11:49:40] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[11:49:40] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[11:49:40] [Server thread/INFO]: View Distance: 10
+[11:49:40] [Server thread/INFO]: Experience Merge Radius: 3.0
+[11:49:40] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[11:49:40] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[11:49:40] [Server thread/INFO]: Clear tick list: false
+[11:49:40] [Server thread/INFO]: Mob Spawn Range: 4
+[11:49:40] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[11:49:40] [Server thread/INFO]: Cane Growth Modifier: 100%
+[11:49:40] [Server thread/INFO]: Melon Growth Modifier: 100%
+[11:49:40] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[11:49:40] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[11:49:40] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[11:49:40] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[11:49:40] [Server thread/INFO]: Sending up to 10 chunks per packet
+[11:49:40] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[11:49:40] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[11:49:40] [Server thread/INFO]: Random Lighting Updates: false
+[11:49:40] [Server thread/INFO]: Structure Info Saving: true
+[11:49:40] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[11:49:40] [Server thread/INFO]: Max TNT Explosions: 100
+[11:49:40] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[11:49:40] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[11:49:40] [Server thread/INFO]: Max Entity Collisions: 8
+[11:49:40] [Server thread/INFO]: Alternative Hopper Ticking: false
+[11:49:40] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[11:49:40] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[11:49:40] [Server thread/INFO]: Item Despawn Rate: 6000
+[11:49:40] [Server thread/INFO]: Item Merge Radius: 2.5
+[11:49:40] [Server thread/INFO]: Anti X-Ray: true
+[11:49:40] [Server thread/INFO]: 	Engine Mode: 1
+[11:49:40] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[11:49:40] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[11:49:40] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[11:49:40] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[11:49:40] [Server thread/INFO]: View Distance: 10
+[11:49:40] [Server thread/INFO]: Experience Merge Radius: 3.0
+[11:49:40] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[11:49:40] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[11:49:40] [Server thread/INFO]: Clear tick list: false
+[11:49:40] [Server thread/INFO]: Mob Spawn Range: 4
+[11:49:40] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[11:49:40] [Server thread/INFO]: Cane Growth Modifier: 100%
+[11:49:40] [Server thread/INFO]: Melon Growth Modifier: 100%
+[11:49:40] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[11:49:40] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[11:49:40] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[11:49:40] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[11:49:40] [Server thread/INFO]: Sending up to 10 chunks per packet
+[11:49:40] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[11:49:40] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[11:49:40] [Server thread/INFO]: Random Lighting Updates: false
+[11:49:40] [Server thread/INFO]: Structure Info Saving: true
+[11:49:40] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[11:49:40] [Server thread/INFO]: Max TNT Explosions: 100
+[11:49:40] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[11:49:40] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[11:49:40] [Server thread/INFO]: Max Entity Collisions: 8
+[11:49:40] [Server thread/INFO]: Alternative Hopper Ticking: false
+[11:49:40] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[11:49:40] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[11:49:40] [Server thread/INFO]: Item Despawn Rate: 6000
+[11:49:40] [Server thread/INFO]: Item Merge Radius: 2.5
+[11:49:40] [Server thread/INFO]: Anti X-Ray: true
+[11:49:40] [Server thread/INFO]: 	Engine Mode: 1
+[11:49:40] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[11:49:40] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[11:49:40] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[11:49:40] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[11:49:40] [Server thread/INFO]: View Distance: 10
+[11:49:40] [Server thread/INFO]: Experience Merge Radius: 3.0
+[11:49:40] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[11:49:40] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[11:49:40] [Server thread/INFO]: Clear tick list: false
+[11:49:40] [Server thread/INFO]: Mob Spawn Range: 4
+[11:49:40] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[11:49:40] [Server thread/INFO]: Cane Growth Modifier: 100%
+[11:49:40] [Server thread/INFO]: Melon Growth Modifier: 100%
+[11:49:40] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[11:49:40] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[11:49:40] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[11:49:40] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[11:49:40] [Server thread/INFO]: Sending up to 10 chunks per packet
+[11:49:40] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[11:49:40] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[11:49:40] [Server thread/INFO]: Random Lighting Updates: false
+[11:49:40] [Server thread/INFO]: Structure Info Saving: true
+[11:49:40] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[11:49:40] [Server thread/INFO]: Max TNT Explosions: 100
+[11:49:40] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[11:49:40] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[11:49:40] [Server thread/INFO]: Max Entity Collisions: 8
+[11:49:40] [Server thread/INFO]: Alternative Hopper Ticking: false
+[11:49:40] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[11:49:40] [Server thread/INFO]: [PluginAdvanced] Disabling PluginAdvanced v1.0
+[11:49:40] [Server thread/INFO]: [Tutorial] Disabling Tutorial v1.0
+[11:49:40] [Server thread/INFO]: [Tutorial] Loading Tutorial v1.0
+[11:49:40] [Server thread/INFO]: [PluginAdvanced] Loading PluginAdvanced v1.0
+[11:49:40] [Server thread/INFO]: [Tutorial] Enabling Tutorial v1.0
+[11:49:40] [Server thread/INFO]: Plugin Tutorial v1.0 enabled
+[11:49:40] [Server thread/INFO]: [PluginAdvanced] Enabling PluginAdvanced v1.0
+[11:49:40] [Server thread/INFO]: PluginExtra v.1.0 enabled!
+[11:49:40] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[11:49:40] [Server thread/INFO]: EinfachJul_: [0;32;1mReload complete.[m
+[11:49:43] [Server thread/INFO]: EinfachJul_ issued server command: /doomsday
+[11:49:43] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m5[0;37;1ms[m
+[11:49:44] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m4[0;37;1ms[m
+[11:49:45] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m3[0;37;1ms[m
+[11:49:46] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m2[0;37;1ms[m
+[11:49:47] [Server thread/INFO]: [0;37;22mWeltuntergang in: [0;37;1m1[0;37;1ms[m
+[11:49:48] [Server thread/INFO]: [0;33;22m[21mDer Weltuntergang hat begonnen![m
+[11:49:57] [Server thread/INFO]: EinfachJul_ issued server command: /fly
+[11:50:00] [Server thread/INFO]: EinfachJul_ issued server command: /fly
+[11:50:06] [Server thread/INFO]: EinfachJul_ issued server command: /gamemode 0
+[11:50:06] [Server thread/INFO]: [EinfachJul_: Set own game mode to Survival Mode]
+[11:50:09] [Server thread/INFO]: EinfachJul_ issued server command: /fly
+[11:50:16] [Server thread/INFO]: EinfachJul_ issued server command: /fly
+[11:50:19] [Server thread/INFO]: EinfachJul_ issued server command: /fly
+[11:50:21] [Server thread/INFO]: EinfachJul_ issued server command: /fly
+[11:50:25] [Server thread/INFO]: EinfachJul_ issued server command: /heal
+[11:50:28] [Server thread/INFO]: EinfachJul_ issued server command: /kit
+[11:50:43] [Server thread/INFO]: EinfachJul_ issued server command: /setspawn
+[11:50:48] [Server thread/INFO]: EinfachJul_ issued server command: /spawn
+[11:50:55] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to PluginAdvanced v1.0
+org.bukkit.event.EventException
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:305) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.fireEvent(SimplePluginManager.java:502) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:487) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:226) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:193) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PlayerInteractManager.a(PlayerInteractManager.java:107) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PlayerConnection.a(PlayerConnection.java:588) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInBlockDig.a(SourceFile:40) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInBlockDig.a(SourceFile:10) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketHandleTask.run(SourceFile:13) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) [?:1.8.0_481]
+	at java.util.concurrent.FutureTask.run(Unknown Source) [?:1.8.0_481]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.z(MinecraftServer.java:696) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.DedicatedServer.z(DedicatedServer.java:316) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.y(MinecraftServer.java:634) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.run(MinecraftServer.java:537) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_481]
+Caused by: java.lang.NullPointerException
+	at de.julian.extra.util.Navigator.handleNavigatorOpener(Navigator.java:27) ~[?:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_481]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at java.lang.reflect.Method.invoke(Unknown Source) ~[?:1.8.0_481]
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:301) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	... 17 more
+[11:50:56] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to PluginAdvanced v1.0
+org.bukkit.event.EventException
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:305) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.fireEvent(SimplePluginManager.java:502) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:487) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:226) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:193) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PlayerInteractManager.a(PlayerInteractManager.java:107) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PlayerConnection.a(PlayerConnection.java:588) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInBlockDig.a(SourceFile:40) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInBlockDig.a(SourceFile:10) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketHandleTask.run(SourceFile:13) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) [?:1.8.0_481]
+	at java.util.concurrent.FutureTask.run(Unknown Source) [?:1.8.0_481]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.z(MinecraftServer.java:696) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.DedicatedServer.z(DedicatedServer.java:316) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.y(MinecraftServer.java:634) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.run(MinecraftServer.java:537) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_481]
+Caused by: java.lang.NullPointerException
+	at de.julian.extra.util.Navigator.handleNavigatorOpener(Navigator.java:27) ~[?:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_481]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at java.lang.reflect.Method.invoke(Unknown Source) ~[?:1.8.0_481]
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:301) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	... 17 more
+[11:50:56] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to PluginAdvanced v1.0
+org.bukkit.event.EventException
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:305) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.fireEvent(SimplePluginManager.java:502) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:487) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:226) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:193) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PlayerInteractManager.a(PlayerInteractManager.java:107) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PlayerConnection.a(PlayerConnection.java:588) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInBlockDig.a(SourceFile:40) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInBlockDig.a(SourceFile:10) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketHandleTask.run(SourceFile:13) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) [?:1.8.0_481]
+	at java.util.concurrent.FutureTask.run(Unknown Source) [?:1.8.0_481]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.z(MinecraftServer.java:696) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.DedicatedServer.z(DedicatedServer.java:316) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.y(MinecraftServer.java:634) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.run(MinecraftServer.java:537) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_481]
+Caused by: java.lang.NullPointerException
+	at de.julian.extra.util.Navigator.handleNavigatorOpener(Navigator.java:27) ~[?:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_481]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at java.lang.reflect.Method.invoke(Unknown Source) ~[?:1.8.0_481]
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:301) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	... 17 more
+[11:50:56] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to PluginAdvanced v1.0
+org.bukkit.event.EventException
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:305) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.fireEvent(SimplePluginManager.java:502) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:487) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:226) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:193) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PlayerInteractManager.a(PlayerInteractManager.java:107) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PlayerConnection.a(PlayerConnection.java:588) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInBlockDig.a(SourceFile:40) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInBlockDig.a(SourceFile:10) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketHandleTask.run(SourceFile:13) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) [?:1.8.0_481]
+	at java.util.concurrent.FutureTask.run(Unknown Source) [?:1.8.0_481]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.z(MinecraftServer.java:696) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.DedicatedServer.z(DedicatedServer.java:316) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.y(MinecraftServer.java:634) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.run(MinecraftServer.java:537) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_481]
+Caused by: java.lang.NullPointerException
+	at de.julian.extra.util.Navigator.handleNavigatorOpener(Navigator.java:27) ~[?:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_481]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at java.lang.reflect.Method.invoke(Unknown Source) ~[?:1.8.0_481]
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:301) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	... 17 more
+[11:50:56] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to PluginAdvanced v1.0
+org.bukkit.event.EventException
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:305) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.fireEvent(SimplePluginManager.java:502) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:487) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:226) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:193) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PlayerInteractManager.a(PlayerInteractManager.java:107) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PlayerConnection.a(PlayerConnection.java:588) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInBlockDig.a(SourceFile:40) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInBlockDig.a(SourceFile:10) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketHandleTask.run(SourceFile:13) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) [?:1.8.0_481]
+	at java.util.concurrent.FutureTask.run(Unknown Source) [?:1.8.0_481]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.z(MinecraftServer.java:696) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.DedicatedServer.z(DedicatedServer.java:316) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.y(MinecraftServer.java:634) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.run(MinecraftServer.java:537) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_481]
+Caused by: java.lang.NullPointerException
+	at de.julian.extra.util.Navigator.handleNavigatorOpener(Navigator.java:27) ~[?:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_481]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at java.lang.reflect.Method.invoke(Unknown Source) ~[?:1.8.0_481]
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:301) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	... 17 more
+[11:50:56] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to PluginAdvanced v1.0
+org.bukkit.event.EventException
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:305) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.fireEvent(SimplePluginManager.java:502) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:487) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:226) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:193) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PlayerInteractManager.a(PlayerInteractManager.java:107) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PlayerConnection.a(PlayerConnection.java:588) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInBlockDig.a(SourceFile:40) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInBlockDig.a(SourceFile:10) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketHandleTask.run(SourceFile:13) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) [?:1.8.0_481]
+	at java.util.concurrent.FutureTask.run(Unknown Source) [?:1.8.0_481]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.z(MinecraftServer.java:696) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.DedicatedServer.z(DedicatedServer.java:316) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.y(MinecraftServer.java:634) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.run(MinecraftServer.java:537) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_481]
+Caused by: java.lang.NullPointerException
+	at de.julian.extra.util.Navigator.handleNavigatorOpener(Navigator.java:27) ~[?:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_481]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at java.lang.reflect.Method.invoke(Unknown Source) ~[?:1.8.0_481]
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:301) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	... 17 more
+[11:50:57] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to PluginAdvanced v1.0
+org.bukkit.event.EventException
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:305) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.fireEvent(SimplePluginManager.java:502) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:487) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:226) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:193) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PlayerInteractManager.a(PlayerInteractManager.java:107) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PlayerConnection.a(PlayerConnection.java:588) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInBlockDig.a(SourceFile:40) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInBlockDig.a(SourceFile:10) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketHandleTask.run(SourceFile:13) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) [?:1.8.0_481]
+	at java.util.concurrent.FutureTask.run(Unknown Source) [?:1.8.0_481]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.z(MinecraftServer.java:696) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.DedicatedServer.z(DedicatedServer.java:316) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.y(MinecraftServer.java:634) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.run(MinecraftServer.java:537) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_481]
+Caused by: java.lang.NullPointerException
+	at de.julian.extra.util.Navigator.handleNavigatorOpener(Navigator.java:27) ~[?:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_481]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at java.lang.reflect.Method.invoke(Unknown Source) ~[?:1.8.0_481]
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:301) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	... 17 more
+[11:50:57] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to PluginAdvanced v1.0
+org.bukkit.event.EventException
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:305) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.fireEvent(SimplePluginManager.java:502) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:487) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:226) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:193) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PlayerInteractManager.a(PlayerInteractManager.java:107) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PlayerConnection.a(PlayerConnection.java:588) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInBlockDig.a(SourceFile:40) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInBlockDig.a(SourceFile:10) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketHandleTask.run(SourceFile:13) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) [?:1.8.0_481]
+	at java.util.concurrent.FutureTask.run(Unknown Source) [?:1.8.0_481]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.z(MinecraftServer.java:696) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.DedicatedServer.z(DedicatedServer.java:316) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.y(MinecraftServer.java:634) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.run(MinecraftServer.java:537) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_481]
+Caused by: java.lang.NullPointerException
+	at de.julian.extra.util.Navigator.handleNavigatorOpener(Navigator.java:27) ~[?:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_481]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at java.lang.reflect.Method.invoke(Unknown Source) ~[?:1.8.0_481]
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:301) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	... 17 more
+[11:50:57] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to PluginAdvanced v1.0
+org.bukkit.event.EventException
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:305) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.fireEvent(SimplePluginManager.java:502) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:487) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:226) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:193) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PlayerInteractManager.a(PlayerInteractManager.java:107) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PlayerConnection.a(PlayerConnection.java:588) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInBlockDig.a(SourceFile:40) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInBlockDig.a(SourceFile:10) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketHandleTask.run(SourceFile:13) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) [?:1.8.0_481]
+	at java.util.concurrent.FutureTask.run(Unknown Source) [?:1.8.0_481]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.z(MinecraftServer.java:696) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.DedicatedServer.z(DedicatedServer.java:316) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.y(MinecraftServer.java:634) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.run(MinecraftServer.java:537) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_481]
+Caused by: java.lang.NullPointerException
+	at de.julian.extra.util.Navigator.handleNavigatorOpener(Navigator.java:27) ~[?:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_481]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at java.lang.reflect.Method.invoke(Unknown Source) ~[?:1.8.0_481]
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:301) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	... 17 more
+[11:50:57] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to PluginAdvanced v1.0
+org.bukkit.event.EventException
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:305) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.fireEvent(SimplePluginManager.java:502) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:487) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:226) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at org.bukkit.craftbukkit.v1_8_R1.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:193) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PlayerInteractManager.a(PlayerInteractManager.java:107) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PlayerConnection.a(PlayerConnection.java:588) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInBlockDig.a(SourceFile:40) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketPlayInBlockDig.a(SourceFile:10) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.PacketHandleTask.run(SourceFile:13) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) [?:1.8.0_481]
+	at java.util.concurrent.FutureTask.run(Unknown Source) [?:1.8.0_481]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.z(MinecraftServer.java:696) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.DedicatedServer.z(DedicatedServer.java:316) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.y(MinecraftServer.java:634) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at net.minecraft.server.v1_8_R1.MinecraftServer.run(MinecraftServer.java:537) [spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_481]
+Caused by: java.lang.NullPointerException
+	at de.julian.extra.util.Navigator.handleNavigatorOpener(Navigator.java:27) ~[?:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_481]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source) ~[?:1.8.0_481]
+	at java.lang.reflect.Method.invoke(Unknown Source) ~[?:1.8.0_481]
+	at org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:301) ~[spigot-1.8.jar:git-Spigot-550ebace-7019900e2]
+	... 17 more
+[11:51:19] [Server thread/INFO]: EinfachJul_ issued server command: /inv save
+[11:51:23] [Server thread/INFO]: EinfachJul_ issued server command: /inv get
+[11:51:38] [Server thread/INFO]: EinfachJul_ issued server command: /mute EinfachJul_
+[11:51:45] [Server thread/INFO]: EinfachJul_ issued server command: /mute EinfachJul_
+[11:51:49] [Async Chat Thread - #0/INFO]: <EinfachJul_> fhkjsdhgkjd[m
+[11:51:50] [Server thread/INFO]: EinfachJul_ issued server command: /cc
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]:  [m
+[11:51:50] [Server thread/INFO]: [0;32;1mDer Chat wurde von [0;33;22mEinfachJul_ [0;32;1mgeleert[m
+[11:52:11] [Server thread/INFO]: EinfachJul_ issued server command: /fly
+[11:53:14] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[12:47:48] [Server thread/INFO]: EinfachJul_ lost connection: Internal Exception: io.netty.handler.timeout.ReadTimeoutException
+[12:47:48] [Server thread/INFO]: EinfachJul_ left the game.
+[13:19:55] [Server thread/INFO]: Stopping the server
+[13:19:55] [Server thread/INFO]: Stopping server
+[13:19:55] [Server thread/INFO]: [PluginAdvanced] Disabling PluginAdvanced v1.0
+[13:19:55] [Server thread/INFO]: [Tutorial] Disabling Tutorial v1.0
+[13:19:55] [Server thread/INFO]: Saving players
+[13:19:55] [Server thread/INFO]: Saving worlds
+[13:19:55] [Server thread/INFO]: Saving chunks for level 'world'/Overworld
+[13:19:55] [Server thread/INFO]: Saving chunks for level 'world_nether'/Nether
+[13:19:55] [Server thread/INFO]: Saving chunks for level 'world_the_end'/The End
