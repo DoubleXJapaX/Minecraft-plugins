@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Schedule 1 Wiki - Suchergebnisse</title>
+	<link href="style.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 2em;
+      background-color: #f9f9f9;
+    }
+
+    h1 {
+      	color: #FFFFFF;
+		padding-left: 10px;
+    }
+
+    .ergebnis {
+      background-color: #DCDCC0;
+      border-left: 5px solid #39462D;
+      padding: 1em;
+      margin-bottom: 1em;
+      border-radius: 0.5em;
+    }
+
+    .ergebnis a {
+      color: #39462D;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.2em;
+    }
+
+    .ergebnis a:hover {
+      text-decoration: underline;
+    }
+    .keineErgebnisse {
+    color: white;
+    background-color: #39462D;
+    padding: 1em;
+    border-radius: 0.5em;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 2em;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+  </style>
+</head>
+	<header>
+  <nav>
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+      <table>
+        <tr>
+          <th><a href="H%20index.html" class="Tab1">Home</a></th>
+          <th><a href="G%20Spielmechaniken.html" class="Tab1">Gameplay</a></th>
+          <th><a href="T%20Beste%20Mixes.html" class="Tab1">Tipps</a></th>
+          <th><a href="E%20Entwickler.html" class="Tab1">Entwickler</a></th>
+        </tr>
+      </table>
+
+      <div id="sucheBox">
+        <input type="text" id="label1" name="Suchen" placeholder="Suchen">
+        <button id="suchButton">🔍</button>
+      </div>
+    </div>
+  </nav>
+
+  <script src="Function.js"></script>
+</header>
+<body class="SBody">
+
+  <h1>Suchergebnisse</h1>
+  <div id="ergebnisse">Lade...</div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const suchbegriff = params.get("query")?.toLowerCase();
+    const ergebnisContainer = document.getElementById("ergebnisse");
+
+    const seiten = [
+		{ titel: "Home", link: "H%20index.html", beschreibung: "Startseite des Wikis" },
+		{ titel: "Gameplay - Spielmechaniken", link: "G%20Spielmechaniken.html", beschreibung: "Spielmechaniken im Detail" },
+		{ titel: "Gameplay - Businesses", link: "G%20Businesses.html", beschreibung: "Alle Businesses aufgelistet" },
+		{ titel: "Gameplay - Properties", link: "G%20Properties.html", beschreibung: "Alle Properties aufgelistet" },
+		{ titel: "Gameplay - Glitches", link: "G%20Glitches.html", beschreibung: "Interessante Glitches" },
+		{ titel: "Tipps - Beste Mixes", link: "T%20Beste%20Mixes.html", beschreibung: "Die Besten Mixes im Spiel" },
+		{ titel: "Tipps - Beste Fahrzeuge", link: "T%20Fahrzeuge.html", beschreibung: "Die Besten Fahrzeuge im Spiel" },
+		{ titel: "Tipps - Dealereinstellungen", link: "T%20Beste%20Dealereinteilungen.html", beschreibung: "Die Besten Kontakte für alle Dealer" },
+		{ titel: "Tipps - Produktions- & Verkaufseinteilung", link: "T%20Produktion%20Verkauf.html", beschreibung: "Produktions- & Verkaufs Setups" },
+		{ titel: "Entwickler - Entwicklerstudio", link: "E%20Entwickler.html", beschreibung: "Alle Infos über den Entwickler" },
+		{ titel: "Entwickler - Community", link: "E%20Community.html", beschreibung: "Interessante Fakten zur Community" },
+    ];
+
+    if (suchbegriff) {
+      const treffer = seiten.filter(eintrag =>
+        eintrag.titel.toLowerCase().includes(suchbegriff) ||
+        eintrag.beschreibung.toLowerCase().includes(suchbegriff)
+      );
+
+      if (treffer.length > 0) {
+        ergebnisContainer.innerHTML = "";
+        treffer.forEach(eintrag => {
+          const div = document.createElement("div");
+          div.className = "ergebnis";
+          div.innerHTML = `<a href="${eintrag.link}">${eintrag.titel}</a><br><small>${eintrag.beschreibung}</small>`;
+          ergebnisContainer.appendChild(div);
+        });
+      } else {
+          ergebnisContainer.innerHTML = `<div class="keineErgebnisse">Keine Ergebnisse gefunden.</div>`;
+      }
+    } else {
+        ergebnisContainer.innerHTML = `<div class="keineErgebnisse">Kein Suchbegriff angegeben.</div>`;
+    }
+  </script>
+
+</body>
+</html>

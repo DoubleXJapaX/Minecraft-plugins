@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schedule 1 Wiki - Tipps</title>
+  <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+      <table>
+        <tr>
+          <th><a href="H%20index.html" class="Tab1">Home</a></th>
+          <th><a href="G%20Spielmechaniken.html" class="Tab1">Gameplay</a></th>
+          <th><a href="T%20Beste%20Mixes.html" class="Tab1active">Tipps</a></th>
+          <th><a href="E%20Entwickler.html" class="Tab1">Entwickler</a></th>
+        </tr>
+      </table>
+
+      <div id="sucheBox">
+        <input type="text" id="label1" name="Suchen" placeholder="Suchen">
+        <button id="suchButton">🔍</button>
+      </div>
+      <button id="openMapBtn">Karte öffnen</button>
+    </div>
+  </nav>
+
+  <script src="Function.js"></script>
+
+  <div align="center">
+    <img src="Bilder/Schedule 1 Logo.png" width="1000em" id="logo">
+  </div>
+</header>
+<main>
+  <div class="PcenterD">
+
+    <h1 class="H1Border" align="center">Tipps</h1>
+
+    <table align="center" class="CNAV">
+      <tr>
+        <th><a href="T%20Beste%20Mixes.html" class="Tab1">Beste Mixes</a></th>
+        <th><a href="T%20Fahrzeuge.html" class="Tab1">Beste Fahrzeuge</a></th>
+        <th><a href="T%20Beste%20Dealereinteilungen.html" class="Tab1active">Beste Dealereinstellungen</a></th>
+        <th><a href="T%20Produktion%20Verkauf.html" class="Tab1">Produktion und Verkauf</a></th>
+      </tr>
+    </table>
+
+          
+    <div class="PBox">
+      <section>
+        <h3>
+          Die besten Dealereinstellungen!
+        </h3>
+        Im ersten Moment scheint es nicht so relevant zu sein, welche Dealer an welche Personen verkaufen. Jedoch spielt
+        dies eine große Rolle dafür wie viel Umsatz der Dealer letztendlich macht.
+        <br>Hier die besten Einstellungen für jeden Dealer:
+      </section>
+
+      <section>
+        <h3>
+          Benji Coleman
+        </h3>
+        <img src="Bilder/Benji.jpg" class="IMG1">
+        <ul>
+          <li>Peter File</li>
+          <li>Donna Martin</li>
+          <li>Kathy Henderson</li>
+          <li>Mick Lubbin</li>
+          <li>Austin Steiner</li>
+          <li>Peggy Meyers</li>
+          <li>Sam Thompson</li>
+          <li>Kyle Cooley</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>
+          Molly Presley
+        </h3>
+        <img src="Bilder/Molly%20Presley.jpg" class="IMG1">
+        <ul>
+          <li>Joyce Ball</li>
+          <li>Meg Cooley</li>
+          <li>Trent Sherman</li>
+          <li>Marco Barone</li>
+          <li>Doris Lubbin</li>
+          <li>Jerry Montero</li>
+          <li>Keith Wagner</li>
+          <li>Mac Cooper</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>
+          Brad Crosby
+        </h3>
+        <img src="Bilder/Schedule-1-Brad.png" class="IMG1">
+        <ul>
+          <li>Louis Fourier</li>
+          <li>Kevin Oakley</li>
+          <li>Eugene Buckley</li>
+          <li>Jennifer Rivera</li>
+          <li>Lucy Pennington</li>
+          <li>Elizabeth Homley</li>
+          <li>Randy Caulfield</li>
+          <li>Geraldine Poon</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>
+          Jane Lucero
+        </h3>
+        <img src="Bilder/jane-lucero-in-schedule-1_1.jpg" class="IMG1">
+        <ul>
+          <li>Lisa Gardener</li>
+          <li>Marco Barone</li>
+          <li>Cranky Frank</li>
+          <li>Anna Chesterfield</li>
+          <li>Greg Figgle</li>
+          <li>Keith Wagner</li>
+          <li>Javier Perez</li>
+          <li>Genghis Barn</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>
+          Wei Long
+        </h3>
+        <img src="Bilder/Wei%20Long.png" class="IMG1">
+        <ul>
+          <li>Chris Sullivan</li>
+          <li>Hank Stevenson</li>
+          <li>Alison Knight</li>
+          <li>Karen Kennedy</li>
+          <li>Jack Knight</li>
+          <li>Carl Bundy</li>
+          <li>Dennis Kennedy</li>
+          <li>Jackie Stevenson</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>
+          Leo Rivers
+        </h3>
+        <img src="Bilder/Leo-Rivers.jpg" class="IMG1">
+        <ul>
+          <li>Lily Turner</li>
+          <li>Walter Cussler</li>
+          <li>Fiona Hancock</li>
+          <li>Jen Heard</li>
+          <li>Herbert Blueball</li>
+          <li>Michael Boog</li>
+          <li>Pearl Moore</li>
+          <li>Ray Hoffman</li>
+        </ul>
+      </section>
+    </div>
+        
+      
+  </div>
+</main>
+<footer class="FBox">
+  <p>Ein Projekt von Julian, Paul und Mattia</p>
+  <p>2025, Pius-Gymnasium Aachen</p>
+</footer>
+<div id="mapOverlay" style="display:none;">
+  <div id="overlayBg"></div>
+  <div id="overlayContent">
+    <button id="closeMapBtn">✖ Schließen</button>
+    <iframe src="https://mapgenie.io/schedule-1/maps/hyland-point"
+            style="width:100%; height:100%; border:none;"></iframe>
+  </div>
+</div>
+
+<script>
+  const openBtn = document.getElementById("openMapBtn");
+  const closeBtn = document.getElementById("closeMapBtn");
+  const overlay = document.getElementById("mapOverlay");
+
+  openBtn.addEventListener("click", () => {
+    overlay.style.display = "block";
+  });
+
+  closeBtn.addEventListener("click", () => {
+    overlay.style.display = "none";
+  });
+</script>
+</body>
+</html>

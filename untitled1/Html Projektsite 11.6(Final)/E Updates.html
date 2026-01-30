@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schedule 1 Wiki - Entwickler</title>
+  <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+      <table>
+        <tr>
+          <th><a href="H%20index.html" class="Tab1">Home</a></th>
+          <th><a href="G%20Spielmechaniken.html" class="Tab1">Gameplay</a></th>
+          <th><a href="T%20Beste%20Mixes.html" class="Tab1">Tipps</a></th>
+          <th><a href="E%20Entwickler.html" class="Tab1active">Entwickler</a></th>
+        </tr>
+      </table>
+
+      <div id="sucheBox">
+        <input type="text" id="label1" name="Suchen" placeholder="Suchen">
+        <button id="suchButton">🔍</button>
+      </div>
+      <button id="openMapBtn">Karte öffnen</button>
+    </div>
+  </nav>
+
+  <script src="Function.js"></script>
+
+  <div align="center">
+    <img src="Bilder/Schedule 1 Logo.png" width="1000em" id="logo">
+  </div>
+</header>
+<main>
+  <div class="PcenterD">
+
+    <h1 class="H1Border" align="center">Entwickler</h1>
+
+    <table align="center" class="CNAV">
+      <tr>
+        <th><a href="E Entwickler.html" class="Tab1">Entwicklerstudio</a></th>
+        <th><a href="E Community.html" class="Tab1">Community</a></th>
+        <th><a href="E Updates.html" class="Tab1active">Updates</a></th>
+        <th><a href="E Zukunft.html" class="Tab1">Zukunft</a></th>
+      </tr>
+    </table>
+
+    <p class="PBox">
+      <br><b>2023</b><br>
+      Frühjahr 2023:<br>
+      Erste Konzeptentwicklung und Planung von „Schedule 1“ durch das australische Entwicklerstudio TVGS (Tyler’s Video
+      Game Studio). Die Idee, ein Open-World-Krimi-Simulationsspiel mit einem Drogenimperium als Thema zu schaffen,
+      entsteht.<br>
+      <br><b>2024</b><br>
+      Frühjahr 2024:<br>
+      Beginn der Entwicklungsarbeit und erste interne Alpha-Tests. Erste Spielmechaniken, wie das Drogensystem und die
+      Wirtschaft, werden getestet. Das Team arbeitet an der Spielwelt und dem Aufbau der offenen Stadt.<br>
+      Sommer 2024:<br>
+      Veröffentlichung von ersten Gameplay-Videos, die die Stadt, das Wirtschaftssystem und die Interaktivität mit der
+      Umgebung zeigen.<br>
+      Herbst 2024:<br>
+      Der erste größere Meilenstein wird erreicht: Die erste Demo ist für alle zugänglich.<br>
+      <br><b>2025</b><br>
+      März 2025:<br>
+      24. März: „Schedule 1“ wird im Early Access auf Steam veröffentlicht. Das Spiel ist sofort ein großer Erfolg, mit
+      über 68.000 gleichzeitigen Spielern.<br>
+      April 2025:<br>
+      3. April: v0.3.4 Open Beta – Eine Beta für den Pawn Shop, die Boutique, weitere Waffen und Dekorierungen sind
+      verfügbar.<br>
+      10. April: v0.3.4 Pawn Shop, Fancy Stuff, and More – Der Pawn Shop, die Boutique, weitere Waffen die Dekorierungen
+      und mehr sind aus der Beta raus.<br>
+      Mai 2025:<br>
+      8. Mai: v0.3.5 Jukebox, Storage Unit – Der Erwerb einer Jukebox, die Musik abspielt ist in der Boutique möglich.
+      Zudem kann man für ein wenig Geld einen kleinen Lagerraum beim Immobilienmarkler kaufen.<br>
+      22. Mai: v0.3.6 Open Beta - Spinde ersetzen dei Betten der Mitarbeiter, Slot-Filter ermöglichen gezielte
+      Iten-Verwaltung, Mitarbeiter können zwischen Immobilien verschoben werden.<br>
+      10.Juni: Tyler hat erstmals eine Ingame-Abstimmung gestartet. Zur Auswahl stehen: Rival Cartel Update; Police
+      Expansion Update und Shrooms Update.<br>
+      <br>
+      Um immer auf dem neusten Stand zu bleiben kann man Tyler auf seinen "<b>Socials</b>" folgen oder auch auf Steam im
+      <b>Update-Log</b> nachschauen.</p>
+
+  </div>
+</main>
+<footer class="FBox">
+  <p>Ein Projekt von Julian, Paul und Mattia</p>
+  <p>2025, Pius-Gymnasium Aachen</p>
+</footer>
+<div id="mapOverlay" style="display:none;">
+  <div id="overlayBg"></div>
+  <div id="overlayContent">
+    <button id="closeMapBtn">✖ Schließen</button>
+    <iframe src="https://mapgenie.io/schedule-1/maps/hyland-point"
+            style="width:100%; height:100%; border:none;"></iframe>
+  </div>
+</div>
+
+<script>
+  const openBtn = document.getElementById("openMapBtn");
+  const closeBtn = document.getElementById("closeMapBtn");
+  const overlay = document.getElementById("mapOverlay");
+
+  openBtn.addEventListener("click", () => {
+    overlay.style.display = "block";
+  });
+
+  closeBtn.addEventListener("click", () => {
+    overlay.style.display = "none";
+  });
+</script>
+</body>
+</html>

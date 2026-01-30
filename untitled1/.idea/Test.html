@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Java für Anfänger</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #f57c00 0%, #ff6f00 100%);
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .header {
+      text-align: center;
+      color: white;
+      margin-bottom: 30px;
+    }
+
+    .header h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+
+    .header p {
+      font-size: 1.2em;
+      opacity: 0.95;
+    }
+
+    .progress-container {
+      background: white;
+      border-radius: 15px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .progress-bar {
+      width: 100%;
+      height: 35px;
+      background: #e9ecef;
+      border-radius: 20px;
+      overflow: hidden;
+      margin-bottom: 10px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #4caf50, #8bc34a);
+      transition: width 0.5s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: bold;
+      font-size: 1.1em;
+    }
+
+    .progress-info {
+      text-align: center;
+      color: #666;
+      font-size: 1.1em;
+    }
+
+    .main-content {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+
+    @media (max-width: 968px) {
+      .main-content {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .sidebar {
+      background: white;
+      border-radius: 15px;
+      padding: 25px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      max-height: 800px;
+      overflow-y: auto;
+    }
+
+    .sidebar h3 {
+      color: #f57c00;
+      margin-bottom: 20px;
+      font-size: 1.5em;
+    }
+
+    .lesson-item {
+      padding: 15px;
+      margin-bottom: 10px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.3s;
+      border: 2px solid transparent;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .lesson-item:hover {
+      background: #fff3e0;
+      transform: translateX(5px);
+    }
+
+    .lesson-item.active {
+      background: #f57c00;
+      color: white;
+      border-color: #f57c00;
+    }
+
+    .lesson-item.completed {
+      background: #e8f5e9;
+      border-color: #4caf50;
+    }
+
+    .lesson-icon {
+      font-size: 1.5em;
+    }
+
+    .lesson-content {
+      background: white;
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .lesson-title {
+      color: #f57c00;
+      font-size: 2em;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .theory-section {
+      background: #f8f9fa;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 25px;
+      border-left: 5px solid #f57c00;
+    }
+
+    .theory-section h3 {
+      color: #f57c00;
+      margin-bottom: 15px;
+    }
+
+    .theory-section p {
+      line-height: 1.8;
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    .theory-section ul {
+      margin-left: 25px;
+      line-height: 1.8;
+    }
+
+    .code-example {
+      background: #263238;
+      color: #aed581;
+      padding: 20px;
+      border-radius: 10px;
+      margin: 20px 0;
+      font-family: 'Courier New', monospace;
+      overflow-x: auto;
+      position: relative;
+    }
+
+    .code-example::before {
+      content: 'Java Code';
+      position: absolute;
+      top: 5px;
+      right: 10px;
+      background: #f57c00;
+      color: white;
+      padding: 3px 10px;
+      border-radius: 5px;
+      font-size: 0.8em;
+    }
+
+    .code-keyword {
+      color: #82aaff;
+    }
+
+    .code-string {
+      color: #c3e88d;
+    }
+
+    .code-comment {
+      color: #676e95;
+      font-style: italic;
+    }
+
+    .important-box {
+      background: #fff3cd;
+      border: 2px solid #ffc107;
+      padding: 15px;
+      border-radius: 10px;
+      margin: 20px 0;
+    }
+
+    .important-box::before {
+      content: '⚡ Wichtig: ';
+      font-weight: bold;
+      color: #f57c00;
+    }
+
+    .tip-box {
+      background: #d1ecf1;
+      border: 2px solid #17a2b8;
+      padding: 15px;
+      border-radius: 10px;
+      margin: 20px 0;
+    }
+
+    .tip-box::before {
+      content: '💡 Tipp: ';
+      font-weight: bold;
+      color: #0c5460;
+    }
+
+    .practice-section {
+      background: #e8f5e9;
+      padding: 25px;
+      border-radius: 10px;
+      margin-top: 30px;
+    }
+
+    .practice-section h3 {
+      color: #2e7d32;
+      margin-bottom: 15px;
+    }
+
+    .code-editor {
+      width: 100%;
+      min-height: 250px;
+      font-family: 'Courier New', monospace;
+      padding: 20px;
+      border: 2px solid #ddd;
+      border-radius: 10px;
+      font-size: 15px;
+      resize: vertical;
+      margin: 15px 0;
+      background: #263238;
+      color: #aed581;
+    }
+
+    .code-editor:focus {
+      outline: none;
+      border-color: #f57c00;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin-top: 15px;
+    }
+
+    button {
+      padding: 15px 30px;
+      border: none;
+      border-radius: 10px;
+      font-size: 1.1em;
+      cursor: pointer;
+      transition: all 0.3s;
+      font-weight: 600;
+    }
+
+    .btn-run {
+      background: #4caf50;
+      color: white;
+    }
+
+    .btn-run:hover {
+      background: #45a049;
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(76,175,80,0.4);
+    }
+
+    .btn-hint {
+      background: #ff9800;
+      color: white;
+    }
+
+    .btn-hint:hover {
+      background: #fb8c00;
+    }
+
+    .btn-solution {
+      background: #2196f3;
+      color: white;
+    }
+
+    .btn-solution:hover {
+      background: #1976d2;
+    }
+
+    .btn-next {
+      background: #f57c00;
+      color: white;
+    }
+
+    .btn-next:hover {
+      background: #ef6c00;
+    }
+
+    .output {
+      margin-top: 20px;
+      padding: 20px;
+      border-radius: 10px;
+      font-family: monospace;
+      white-space: pre-wrap;
+      display: none;
+      font-size: 1.1em;
+    }
+
+    .output.success {
+      background: #d4edda;
+      border: 3px solid #28a745;
+      color: #155724;
+      display: block;
+    }
+
+    .output.error {
+      background: #f8d7da;
+      border: 3px solid #dc3545;
+      color: #721c24;
+      display: block;
+    }
+
+    .hint-box {
+      margin-top: 15px;
+      padding: 20px;
+      background: #fff3cd;
+      border-left: 5px solid #ffc107;
+      border-radius: 10px;
+      display: none;
+    }
+
+    .visual-example {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      margin: 20px 0;
+      border: 2px solid #f57c00;
+    }
+
+    .visual-example h4 {
+      color: #f57c00;
+      margin-bottom: 15px;
+    }
+
+    .memory-box {
+      display: inline-block;
+      padding: 15px 25px;
+      border: 3px solid #2196f3;
+      border-radius: 10px;
+      margin: 10px;
+      background: #e3f2fd;
+      font-family: monospace;
+      font-size: 1.1em;
+    }
+
+    .arrow {
+      display: inline-block;
+      margin: 0 15px;
+      font-size: 2em;
+      color: #f57c00;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>☕ Java Programmieren Lernen</h1>
+    <p>Der komplette Anfängerkurs - Schritt für Schritt erklärt</p>
+  </div>
+
+  <div class="progress-container">
+    <div class="progress-bar">
+      <div class="progress-fill" id="progressBar">0%</div>
+    </div>
+    <div class="progress-info" id="progressInfo">Lektion 1 von 15 • 0 abgeschlossen</div>
+  </div>
+
+  <div class="main-content">
+    <div class="sidebar">
+      <h3>📚 Lektionen</h3>
+      <div id="lessonList"></div>
+    </div>
+
+    <div class="lesson-content" id="lessonContent"></div>
+  </div>
+</div>
+
+<script>
+  const lessons = [
+    {
+      id: 1,
+      title: "Was ist Java?",
+      icon: "☕",
+      theory: `
+                    <h3>Willkommen zu Java!</h3>
+                    <p>Java ist eine der beliebtesten Programmiersprachen der Welt. Mit Java kannst du:</p>
+                    <ul>
+                        <li>Apps für Android-Smartphones entwickeln</li>
+                        <li>Webseiten erstellen</li>
+                        <li>Spiele programmieren</li>
+                        <li>Und vieles mehr!</li>
+                    </ul>
+                    <p><strong>Warum Java lernen?</strong></p>
+                    <ul>
+                        <li>Es läuft auf jedem Computer (Windows, Mac, Linux)</li>
+                        <li>Viele große Firmen nutzen Java (Google, Netflix, Amazon)</li>
+                        <li>Es ist anfängerfreundlich und logisch aufgebaut</li>
+                    </ul>
+                `,
+      codeExample: `<span class="code-comment">// Dein erstes Java-Programm!</span>
+<span class="code-keyword">public class</span> MeinErstesProramm {
+    <span class="code-keyword">public static void</span> main(String[] args) {
+        System.out.println(<span class="code-string">"Hallo Welt!"</span>);
+    }
+}`,
+      important: "Jedes Java-Programm beginnt mit einer Klasse und der main-Methode. Das ist wie der Startknopf deines Programms!",
+      task: "Schreibe dein erstes Java-Programm, das 'Willkommen bei Java!' ausgibt.",
+      starter: `public class MeinProgramm {
+    public static void main(String[] args) {
+        // Schreibe hier deinen Code
+
+    }
+}`,
+      solution: `public class MeinProgramm {
+    public static void main(String[] args) {
+        System.out.println("Willkommen bei Java!");
+    }
+}`,
+      hint: "Verwende System.out.println() um Text auszugeben. Vergiss die Anführungszeichen nicht!",
+      check: (code) => code.includes('while') && code.includes('i++') && code.includes('summe')
+    },
+    {
+      id: 7,
+      title: "For-Schleifen",
+      icon: "➰",
+      theory: `
+                    <h3>Die elegante Schleife</h3>
+                    <p>For-Schleifen sind perfekt, wenn du genau weißt, wie oft etwas wiederholt werden soll.</p>
+                    <p><strong>Aufbau:</strong> for (Start; Bedingung; Schrittweite) { code }</p>
+                `,
+      codeExample: `<span class="code-comment">// Zahlen von 0 bis 4</span>
+<span class="code-keyword">for</span> (<span class="code-keyword">int</span> i = 0; i < 5; i++) {
+    System.out.println(i);
+}
+
+<span class="code-comment">// Rückwärts zählen</span>
+<span class="code-keyword">for</span> (<span class="code-keyword">int</span> i = 10; i >= 0; i--) {
+    System.out.println(i);
+}
+
+<span class="code-comment">// In 2er-Schritten</span>
+<span class="code-keyword">for</span> (<span class="code-keyword">int</span> i = 0; i <= 10; i += 2) {
+    System.out.println(i);  <span class="code-comment">// 0, 2, 4, 6, 8, 10</span>
+}`,
+      tip: "For-Schleifen sind meist besser lesbar als while-Schleifen, wenn du eine feste Anzahl Wiederholungen brauchst.",
+      task: "Erstelle ein Programm, das das kleine Einmaleins einer Zahl ausgibt (z.B. 1×5, 2×5, 3×5, ... bis 10×5)!",
+      starter: `import java.util.Scanner;
+
+public class Einmaleins {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("Welche Zahl? ");
+        int zahl = scanner.nextInt();
+
+        // Erstelle eine for-Schleife für das Einmaleins
+
+
+    }
+}`,
+      solution: `import java.util.Scanner;
+
+public class Einmaleins {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("Welche Zahl? ");
+        int zahl = scanner.nextInt();
+
+        for (int i = 1; i <= 10; i++) {
+            System.out.println(i + " × " + zahl + " = " + (i * zahl));
+        }
+    }
+}`,
+      hint: "Nutze eine for-Schleife von 1 bis 10: for (int i = 1; i <= 10; i++)",
+      check: (code) => code.includes('for') && code.includes('*') && code.includes('<=')
+    }
+  ];
+
+  let currentLesson = 0;
+  let completedLessons = [];
+
+  function renderLessonList() {
+    const list = document.getElementById('lessonList');
+    list.innerHTML = lessons.map((lesson, index) => `
+                <div class="lesson-item ${currentLesson === index ? 'active' : ''} ${completedLessons.includes(index) ? 'completed' : ''}"
+                     onclick="loadLesson(${index})">
+                    <span class="lesson-icon">${completedLessons.includes(index) ? '✅' : lesson.icon}</span>
+                    <span>${lesson.title}</span>
+                </div>
+            `).join('');
+  }
+
+  function loadLesson(index) {
+    currentLesson = index;
+    const lesson = lessons[index];
+
+    document.getElementById('lessonContent').innerHTML = `
+                <div class="lesson-title">
+                    <span>${lesson.icon}</span>
+                    <span>${lesson.title}</span>
+                </div>
+
+                <div class="theory-section">
+                    ${lesson.theory}
+                </div>
+
+                <div class="code-example">${lesson.codeExample}</div>
+
+                ${lesson.important ? `<div class="important-box">${lesson.important}</div>` : ''}
+                ${lesson.tip ? `<div class="tip-box">${lesson.tip}</div>` : ''}
+
+                <div class="practice-section">
+                    <h3>💪 Jetzt bist du dran!</h3>
+                    <p><strong>Aufgabe:</strong> ${lesson.task}</p>
+
+                    <textarea class="code-editor" id="codeEditor">${lesson.starter}</textarea>
+
+                    <div class="buttons">
+                        <button class="btn-run" onclick="checkCode()">▶ Code prüfen</button>
+                        <button class="btn-hint" onclick="showHint()">💡 Hinweis</button>
+                        <button class="btn-solution" onclick="showSolution()">👁️ Lösung zeigen</button>
+                        ${index < lessons.length - 1 ? '<button class="btn-next" onclick="nextLesson()">Weiter →</button>' : ''}
+                    </div>
+
+                    <div class="hint-box" id="hintBox"></div>
+                    <div class="output" id="output"></div>
+                </div>
+            `;
+
+    renderLessonList();
+    updateProgress();
+  }
+
+  function checkCode() {
+    const lesson = lessons[currentLesson];
+    const code = document.getElementById('codeEditor').value;
+    const output = document.getElementById('output');
+
+    if (lesson.check(code)) {
+      output.className = 'output success';
+      output.textContent = '🎉 Perfekt! Deine Lösung ist richtig!\n\nGut gemacht! Du verstehst das Konzept.';
+
+      if (!completedLessons.includes(currentLesson)) {
+        completedLessons.push(currentLesson);
+        updateProgress();
+        renderLessonList();
+      }
+    } else {
+      output.className = 'output error';
+      output.textContent = '❌ Noch nicht ganz richtig.\n\nÜberprüfe deinen Code noch einmal. Nutze den Hinweis-Button, wenn du Hilfe brauchst!';
+    }
+  }
+
+  function showHint() {
+    const lesson = lessons[currentLesson];
+    const hintBox = document.getElementById('hintBox');
+    hintBox.textContent = '💡 ' + lesson.hint;
+    hintBox.style.display = 'block';
+  }
+
+  function showSolution() {
+    if (confirm('Möchtest du wirklich die Lösung sehen? Versuche es erst selbst!')) {
+      const lesson = lessons[currentLesson];
+      document.getElementById('codeEditor').value = lesson.solution;
+    }
+  }
+
+  function nextLesson() {
+    if (currentLesson < lessons.length - 1) {
+      loadLesson(currentLesson + 1);
+      window.scrollTo(0, 0);
+    }
+  }
+
+  function updateProgress() {
+    const progress = (completedLessons.length / lessons.length) * 100;
+    const progressBar = document.getElementById('progressBar');
+    progressBar.style.width = progress + '%';
+    progressBar.textContent = Math.round(progress) + '%';
+
+    document.getElementById('progressInfo').textContent =
+      `Lektion ${currentLesson + 1} von ${lessons.length} • ${completedLessons.length} abgeschlossen`;
+  }
+
+  loadLesson(0);
+</script>
+</body>
+</html>: (code) => code.includes('System.out.println') && code.includes('Willkommen bei Java')
+},
+{
+id: 2,
+title: "Variablen verstehen",
+icon: "📦",
+theory: `
+<h3>Was sind Variablen?</h3>
+<p>Stell dir Variablen wie beschriftete Schachteln vor. In jede Schachtel kannst du etwas hineinlegen und später wieder herausholen.</p>
+<div class="visual-example">
+  <h4>So funktioniert's:</h4>
+  <div class="memory-box">name = "Anna"</div>
+  <span class="arrow">→</span>
+  <div class="memory-box">alter = 25</div>
+</div>
+<p><strong>Wichtige Variablentypen:</strong></p>
+<ul>
+  <li><strong>int</strong> - Ganze Zahlen (z.B. 5, 100, -3)</li>
+  <li><strong>double</strong> - Kommazahlen (z.B. 3.14, -0.5)</li>
+  <li><strong>String</strong> - Text (z.B. "Hallo", "Java")</li>
+  <li><strong>boolean</strong> - Wahr oder Falsch (true, false)</li>
+</ul>
+`,
+codeExample: `<span class="code-comment">// Variablen erstellen und verwenden</span>
+<span class="code-keyword">int</span> alter = 25;
+<span class="code-keyword">String</span> name = <span class="code-string">"Max"</span>;
+<span class="code-keyword">double</span> groesse = 1.80;
+<span class="code-keyword">boolean</span> istStudent = <span class="code-keyword">true</span>;
+
+System.out.println(<span class="code-string">"Name: "</span> + name);
+System.out.println(<span class="code-string">"Alter: "</span> + alter);`,
+important: "Der Variablenname muss mit einem Kleinbuchstaben beginnen. Zahlen dürfen nicht am Anfang stehen!",
+tip: "Gib deinen Variablen aussagekräftige Namen. 'alter' ist besser als 'x'.",
+task: "Erstelle drei Variablen: deinen Namen (String), dein Alter (int) und deine Lieblingszahl (double). Gib alle drei aus!",
+starter: `public class Variablen {
+public static void main(String[] args) {
+// Erstelle hier deine Variablen
+
+
+
+// Gib sie aus
+
+}
+}`,
+solution: `public class Variablen {
+public static void main(String[] args) {
+String name = "Anna";
+int alter = 20;
+double lieblingszahl = 7.5;
+
+System.out.println("Name: " + name);
+System.out.println("Alter: " + alter);
+System.out.println("Lieblingszahl: " + lieblingszahl);
+}
+}`,
+hint: "Syntax: Typ name = Wert; \nBeispiel: int zahl = 42;",
+check: (code) => code.includes('String') && code.includes('int') && code.includes('double') && code.includes('System.out.println')
+},
+{
+id: 3,
+title: "Rechnen mit Java",
+icon: "🔢",
+theory: `
+<h3>Mathematische Operationen</h3>
+<p>Java kann wie ein Taschenrechner rechnen!</p>
+<ul>
+  <li><strong>+</strong> Addition (5 + 3 = 8)</li>
+  <li><strong>-</strong> Subtraktion (10 - 4 = 6)</li>
+  <li><strong>*</strong> Multiplikation (6 * 2 = 12)</li>
+  <li><strong>/</strong> Division (20 / 4 = 5)</li>
+  <li><strong>%</strong> Modulo/Rest (10 % 3 = 1)</li>
+</ul>
+`,
+codeExample: `<span class="code-keyword">int</span> a = 10;
+<span class="code-keyword">int</span> b = 3;
+
+<span class="code-keyword">int</span> summe = a + b;      <span class="code-comment">// 13</span>
+<span class="code-keyword">int</span> differenz = a - b; <span class="code-comment">// 7</span>
+<span class="code-keyword">int</span> produkt = a * b;   <span class="code-comment">// 30</span>
+<span class="code-keyword">int</span> quotient = a / b;  <span class="code-comment">// 3</span>
+<span class="code-keyword">int</span> rest = a % b;      <span class="code-comment">// 1</span>
+
+System.out.println(<span class="code-string">"Summe: "</span> + summe);`,
+tip: "Bei Division von ganzen Zahlen wird das Ergebnis abgerundet. 7/2 = 3 (nicht 3.5). Verwende double für Kommazahlen!",
+task: "Erstelle ein Programm, das zwei Zahlen addiert, multipliziert und den Rest berechnet. Gib alle Ergebnisse aus!",
+starter: `public class Rechnen {
+public static void main(String[] args) {
+int zahl1 = 15;
+int zahl2 = 4;
+
+// Berechne Summe, Produkt und Rest
+
+
+
+// Gib die Ergebnisse aus
+
+}
+}`,
+solution: `public class Rechnen {
+public static void main(String[] args) {
+int zahl1 = 15;
+int zahl2 = 4;
+
+int summe = zahl1 + zahl2;
+int produkt = zahl1 * zahl2;
+int rest = zahl1 % zahl2;
+
+System.out.println("Summe: " + summe);
+System.out.println("Produkt: " + produkt);
+System.out.println("Rest: " + rest);
+}
+}`,
+hint: "Erstelle neue Variablen für die Ergebnisse: int summe = zahl1 + zahl2;",
+check: (code) => code.includes('+') && code.includes('*') && code.includes('%')
+},
+{
+id: 4,
+title: "Eingaben vom Benutzer",
+icon: "⌨️",
+theory: `
+<h3>Mit dem Benutzer interagieren</h3>
+<p>Mit der Scanner-Klasse können wir Eingaben vom Benutzer lesen!</p>
+<p><strong>So funktioniert's:</strong></p>
+<ul>
+  <li>Wir erstellen einen Scanner</li>
+  <li>Wir fragen nach einer Eingabe</li>
+  <li>Wir speichern die Eingabe in einer Variable</li>
+</ul>
+`,
+codeExample: `<span class="code-keyword">import</span> java.util.Scanner;
+
+<span class="code-keyword">public class</span> Eingabe {
+<span class="code-keyword">public static void</span> main(String[] args) {
+Scanner scanner = <span class="code-keyword">new</span> Scanner(System.in);
+
+System.out.print(<span class="code-string">"Wie heißt du? "</span>);
+String name = scanner.nextLine();
+
+System.out.print(<span class="code-string">"Wie alt bist du? "</span>);
+<span class="code-keyword">int</span> alter = scanner.nextInt();
+
+System.out.println(<span class="code-string">"Hallo "</span> + name + <span class="code-string">", du bist "</span> + alter);
+}
+}`,
+important: "Vergiss nicht 'import java.util.Scanner;' ganz oben zu schreiben!",
+tip: "nextLine() liest Text, nextInt() liest Zahlen, nextDouble() liest Kommazahlen.",
+task: "Erstelle ein Programm, das nach Namen und Geburtsjahr fragt, dann das Alter berechnet und ausgibt!",
+starter: `import java.util.Scanner;
+
+public class AlterBerechnen {
+public static void main(String[] args) {
+Scanner scanner = new Scanner(System.in);
+
+// Frage nach Name und Geburtsjahr
+
+
+// Berechne das Alter (2024 - geburtsjahr)
+
+
+// Gib das Ergebnis aus
+
+}
+}`,
+solution: `import java.util.Scanner;
+
+public class AlterBerechnen {
+public static void main(String[] args) {
+Scanner scanner = new Scanner(System.in);
+
+System.out.print("Wie heißt du? ");
+String name = scanner.nextLine();
+
+System.out.print("In welchem Jahr wurdest du geboren? ");
+int geburtsjahr = scanner.nextInt();
+
+int alter = 2024 - geburtsjahr;
+
+System.out.println(name + ", du bist etwa " + alter + " Jahre alt!");
+}
+}`,
+hint: "Verwende scanner.nextLine() für Text und scanner.nextInt() für Zahlen.",
+check: (code) => code.includes('Scanner') && code.includes('nextLine') && code.includes('nextInt')
+},
+{
+id: 5,
+title: "If-Bedingungen",
+icon: "🔀",
+theory: `
+<h3>Entscheidungen treffen</h3>
+<p>Mit if-Bedingungen kann dein Programm Entscheidungen treffen!</p>
+<div class="visual-example">
+  <h4>Wie eine Weggabelung:</h4>
+  <p>Wenn es regnet → nimm einen Regenschirm<br>
+    Sonst → genieße die Sonne</p>
+</div>
+<p><strong>Vergleichsoperatoren:</strong></p>
+<ul>
+  <li><strong>==</strong> gleich</li>
+  <li><strong>!=</strong> ungleich</li>
+  <li><strong>&gt;</strong> größer als</li>
+  <li><strong>&lt;</strong> kleiner als</li>
+  <li><strong>&gt;=</strong> größer oder gleich</li>
+  <li><strong>&lt;=</strong> kleiner oder gleich</li>
+</ul>
+`,
+codeExample: `<span class="code-keyword">int</span> alter = 18;
+
+<span class="code-keyword">if</span> (alter >= 18) {
+System.out.println(<span class="code-string">"Du bist volljährig!"</span>);
+} <span class="code-keyword">else</span> {
+System.out.println(<span class="code-string">"Du bist noch minderjährig."</span>);
+}
+
+<span class="code-comment">// Mit else if für mehrere Bedingungen</span>
+<span class="code-keyword">if</span> (alter < 13) {
+System.out.println(<span class="code-string">"Kind"</span>);
+} <span class="code-keyword">else if</span> (alter < 18) {
+System.out.println(<span class="code-string">"Teenager"</span>);
+} <span class="code-keyword">else</span> {
+System.out.println(<span class="code-string">"Erwachsener"</span>);
+}`,
+important: "Verwende == für Vergleiche, nicht =! Das einzelne = ist für Zuweisungen.",
+task: "Erstelle ein Programm, das eine Zahl einliest und prüft, ob sie positiv, negativ oder null ist!",
+starter: `import java.util.Scanner;
+
+public class ZahlPruefen {
+public static void main(String[] args) {
+Scanner scanner = new Scanner(System.in);
+
+System.out.print("Gib eine Zahl ein: ");
+int zahl = scanner.nextInt();
+
+// Prüfe ob die Zahl positiv, negativ oder null ist
+
+
+}
+}`,
+solution: `import java.util.Scanner;
+
+public class ZahlPruefen {
+public static void main(String[] args) {
+Scanner scanner = new Scanner(System.in);
+
+System.out.print("Gib eine Zahl ein: ");
+int zahl = scanner.nextInt();
+
+if (zahl > 0) {
+System.out.println("Die Zahl ist positiv!");
+} else if (zahl < 0) {
+System.out.println("Die Zahl ist negativ!");
+} else {
+System.out.println("Die Zahl ist null!");
+}
+}
+}`,
+hint: "Verwende if (zahl > 0) für positiv, else if (zahl < 0) für negativ, else für null.",
+check: (code) => code.includes('if') && code.includes('else') && (code.includes('>') || code.includes('<'))
+},
+{
+id: 6,
+title: "While-Schleifen",
+icon: "🔄",
+theory: `
+<h3>Code wiederholen</h3>
+<p>Schleifen lassen Code mehrfach ablaufen - wie eine Endlosschleife im Lied!</p>
+<p><strong>While-Schleife:</strong> Wiederholt Code, solange eine Bedingung wahr ist.</p>
+<div class="visual-example">
+  <h4>Beispiel aus dem Alltag:</h4>
+  <p>Solange noch Wasser im Glas ist → trinke<br>
+    Solange der Wecker nicht klingelt → schlafe weiter</p>
+</div>
+`,
+codeExample: `<span class="code-comment">// Zahlen von 1 bis 5 ausgeben</span>
+<span class="code-keyword">int</span> i = 1;
+
+<span class="code-keyword">while</span> (i <= 5) {
+System.out.println(<span class="code-string">"Zahl: "</span> + i);
+i++;  <span class="code-comment">// i um 1 erhöhen</span>
+}
+
+<span class="code-comment">// Ausgabe:</span>
+<span class="code-comment">// Zahl: 1</span>
+<span class="code-comment">// Zahl: 2</span>
+<span class="code-comment">// Zahl: 3</span>
+<span class="code-comment">// Zahl: 4</span>
+<span class="code-comment">// Zahl: 5</span>`,
+important: "Vergiss nicht, die Bedingung zu verändern (z.B. i++), sonst läuft die Schleife endlos!",
+tip: "i++ ist eine Kurzform für i = i + 1",
+task: "Schreibe ein Programm, das die Zahlen von 1 bis 10 ausgibt. Berechne dabei die Summe aller Zahlen!",
+starter: `public class Schleife {
+public static void main(String[] args) {
+int i = 1;
+int summe = 0;
+
+// Schreibe eine while-Schleife
+
+
+
+System.out.println("Summe: " + summe);
+}
+}`,
+solution: `public class Schleife {
+public static void main(String[] args) {
+int i = 1;
+int summe = 0;
+
+while (i <= 10) {
+System.out.println(i);
+summe = summe + i;
+i++;
+}
+
+System.out.println("Summe: " + summe);
+}
+}`,
+hint: "Struktur: while (bedingung) { code; i++; }",
+check

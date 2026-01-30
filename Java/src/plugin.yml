@@ -1,0 +1,25 @@
+name: Tutorial
+version: 1.0
+main: de.Julian.tutorial.main.Main
+
+commands:
+   heal:
+      description: Heals and feeds the Player
+   kit:
+      description: Opens the Kit-Menu
+   setspawn:
+      description: Sets your Spawnpoint
+   spawn:
+      description: Teleports the player to his set Spawnpoint
+   doomsday:
+      description: Starts the dDomsday
+   cc:
+      description: Clears the Chat
+   mute:
+      description: mutes an Player
+   party:
+      description: Starts a Party
+   inv:
+      description: Saves and loads your Inventory
+   fly:
+      description: Allows the Player to fly

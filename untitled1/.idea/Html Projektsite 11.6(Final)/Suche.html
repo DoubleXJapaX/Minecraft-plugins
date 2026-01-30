@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Schedule 1 Wiki - Suchergebnisse</title>
+  <link href="style.css" rel="stylesheet">
+  <script src="ScrollTop.js" defer></script>
+  <script src="DarkMode.js" defer></script>
+  <script src="Function.js" defer></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 2em;
+    }
+
+    h1 {
+      color: var(--header-text);
+      padding-left: 10px;
+      transition: color 0.3s ease;
+    }
+
+    .ergebnis {
+      background-color: var(--bg-color);
+      border-left: 5px solid var(--border-color);
+      padding: 1em;
+      margin-bottom: 1em;
+      border-radius: 0.5em;
+      transition: all 0.3s ease;
+      box-shadow: 0 3px 6px var(--shadow-color);
+    }
+
+    .ergebnis a {
+      color: var(--accent-color);
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.2em;
+      transition: color 0.3s ease;
+    }
+
+    .ergebnis a:hover {
+      text-decoration: underline;
+    }
+
+    .ergebnis small {
+      color: var(--text-color);
+      transition: color 0.3s ease;
+    }
+
+    .keineErgebnisse {
+      color: var(--bg-color);
+      background-color: var(--accent-color);
+      padding: 1em;
+      border-radius: 0.5em;
+      font-weight: bold;
+      text-align: center;
+      margin-top: 2em;
+      box-shadow: 0 0 10px var(--shadow-color);
+      transition: all 0.3s ease;
+    }
+
+    #ergebnisse {
+      margin-top: 2em;
+    }
+  </style>
+</head>
+
+<body class="SBody">
+<button id="themeToggle" title="Dark Mode umschalten">🌙</button>
+
+<header>
+  <nav>
+    <div class="nav-container">
+      <ul class="main-nav">
+        <li class="nav-item">
+          <a href="H%20index.html" class="Tab1">Home</a>
+        </li>
+        <li class="nav-item has-dropdown">
+          <a href="G%20Spielmechaniken.html" class="Tab1">Gameplay</a>
+          <ul class="dropdown">
+            <li><a href="G%20Spielmechaniken.html">➤ Spielmechaniken</a></li>
+            <li><a href="G%20Businesses.html">➤ Businesses</a></li>
+            <li><a href="G%20Properties.html">➤ Properties</a></li>
+            <li><a href="G%20Glitches.html">➤ Glitches</a></li>
+          </ul>
+        </li>
+        <li class="nav-item has-dropdown">
+          <a href="T%20Beste%20Mixes.html" class="Tab1">Tipps</a>
+          <ul class="dropdown">
+            <li><a href="T%20Beste%20Mixes.html">➤ Mixe</a></li>
+            <li><a href="T%20Fahrzeuge.html">➤ Fahrzeuge</a></li>
+            <li><a href="T%20Beste%20Dealereinteilungen.html">➤ Dealer</a></li>
+            <li><a href="T%20Produktion%20Verkauf.html">➤ Layouts</a></li>
+          </ul>
+        </li>
+        <li class="nav-item has-dropdown">
+          <a href="E%20Entwickler.html" class="Tab1">Entwickler</a>
+          <ul class="dropdown">
+            <li><a href="E%20Entwickler.html">➤ Entwicklerstudio</a></li>
+            <li><a href="E%20Community.html">➤ Community</a></li>
+            <li><a href="E%20Updates.html">➤ Updates</a></li>
+            <li><a href="E%20Zukunft.html">➤ Zukunft</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <div id="sucheBox">
+        <input type="text" id="label1" name="Suchen" placeholder="Suchen">
+        <button id="suchButton">🔍</button>
+      </div>
+
+      <button id="openMapBtn">Karte öffnen</button>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <h1>Suchergebnisse</h1>
+  <div id="ergebnisse">Lade...</div>
+</main>
+
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const suchbegriff = params.get("query")?.toLowerCase();
+  const ergebnisContainer = document.getElementById("ergebnisse");
+
+  const seiten = [
+    {titel: "Home", link: "H%20index.html", beschreibung: "Startseite des Wikis"},
+    {titel: "Gameplay - Spielmechaniken", link: "G%20Spielmechaniken.html", beschreibung: "Spielmechaniken im Detail"},
+    {titel: "Gameplay - Businesses", link: "G%20Businesses.html", beschreibung: "Alle Businesses aufgelistet"},
+    {titel: "Gameplay - Properties", link: "G%20Properties.html", beschreibung: "Alle Properties aufgelistet"},
+    {titel: "Gameplay - Glitches", link: "G%20Glitches.html", beschreibung: "Interessante Glitches"},
+    {titel: "Tipps - Beste Mixes", link: "T%20Beste%20Mixes.html", beschreibung: "Die Besten Mixes im Spiel"},
+    {titel: "Tipps - Beste Fahrzeuge", link: "T%20Fahrzeuge.html", beschreibung: "Die Besten Fahrzeuge im Spiel"},
+    {
+      titel: "Tipps - Dealereinstellungen",
+      link: "T%20Beste%20Dealereinteilungen.html",
+      beschreibung: "Die Besten Kontakte für alle Dealer"
+    },
+    {
+      titel: "Tipps - Produktions- & Verkaufseinteilung",
+      link: "T%20Produktion%20Verkauf.html",
+      beschreibung: "Produktions- & Verkaufs Setups"
+    },
+    {
+      titel: "Entwickler - Entwicklerstudio",
+      link: "E%20Entwickler.html",
+      beschreibung: "Alle Infos über den Entwickler"
+    },
+    {titel: "Entwickler - Community", link: "E%20Community.html", beschreibung: "Interessante Fakten zur Community"},
+  ];
+
+  if (suchbegriff) {
+    const treffer = seiten.filter(eintrag =>
+      eintrag.titel.toLowerCase().includes(suchbegriff) ||
+      eintrag.beschreibung.toLowerCase().includes(suchbegriff)
+    );
+
+    if (treffer.length > 0) {
+      ergebnisContainer.innerHTML = "";
+      treffer.forEach(eintrag => {
+        const div = document.createElement("div");
+        div.className = "ergebnis";
+        div.innerHTML = `<a href="${eintrag.link}">${eintrag.titel}</a><br><small>${eintrag.beschreibung}</small>`;
+        ergebnisContainer.appendChild(div);
+      });
+    } else {
+      ergebnisContainer.innerHTML = `<div class="keineErgebnisse">Keine Ergebnisse gefunden.</div>`;
+    }
+  } else {
+    ergebnisContainer.innerHTML = `<div class="keineErgebnisse">Kein Suchbegriff angegeben.</div>`;
+  }
+</script>
+
+<div id="mapOverlay" style="display:none;">
+  <div id="overlayBg"></div>
+  <div id="overlayContent">
+    <div id="row">
+      <span id="overlaytext">Hyland Point.exe</span>
+      <button id="closeMapBtn">✖ Schließen</button>
+    </div>
+    <iframe src="https://mapgenie.io/schedule-1/maps/hyland-point"
+            style="width:100%; height:100%; border:none;"></iframe>
+  </div>
+</div>
+
+<script>
+  const openBtn = document.getElementById("openMapBtn");
+  const closeBtn = document.getElementById("closeMapBtn");
+  const overlay = document.getElementById("mapOverlay");
+
+  openBtn.addEventListener("click", () => {
+    overlay.style.display = "block";
+  });
+
+  closeBtn.addEventListener("click", () => {
+    overlay.style.display = "none";
+  });
+</script>
+
+</body>
+</html>

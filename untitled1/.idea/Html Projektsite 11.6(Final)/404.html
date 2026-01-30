@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 – Produkt nicht gefunden | Schedule 1 Wiki</title>
+  <link href="style.css" rel="stylesheet">
+  <script src="404Suche.js" defer></script>
+  <style>
+    .error-container {
+      max-width: 800px;
+      margin: 120px auto 60px;
+      padding: 2rem;
+      background: var(--bg-color);
+      border: 5px solid var(--border-color);
+      border-radius: 1rem;
+      box-shadow: 0 12px 24px var(--shadow-color);
+      text-align: center;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text-color);
+    }
+
+    .error-container h1 {
+      font-size: 4rem;
+      margin-bottom: 0.5rem;
+      color: var(--accent-color);
+      text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+    }
+
+    .error-container h2 {
+      font-size: 1.8rem;
+      margin: 1rem 0 2rem;
+      color: var(--text-color);
+    }
+
+    .error-meme {
+      max-width: 100%;
+      height: auto;
+      border: 4px solid var(--border-color);
+      border-radius: 1rem;
+      margin: 1.5rem 0;
+      box-shadow: 0 8px 16px var(--shadow-color);
+    }
+
+    .error-links {
+      margin: 2rem 0;
+      font-size: 1.3rem;
+    }
+
+    .error-links a {
+      display: inline-block;
+      margin: 0.8rem 1.2rem;
+      padding: 12px 28px;
+      background: var(--accent-color);
+      color: var(--bg-color);
+      border-radius: 1rem;
+      text-decoration: none;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+
+    .error-links a:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 16px var(--shadow-color);
+    }
+
+    #search-box-404 {
+      max-width: 500px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    #search-box-404 input {
+      width: 70%;
+      padding: 12px 12px;
+      border: 3px solid var(--border-color);
+      border-radius: 1rem 0 0 1rem;
+      font-size: 1.1rem;
+      background: var(--label-bg);
+      color: var(--text-color);
+    }
+
+    #search-box-404 button {
+      padding: 10px 10px;
+      margin-left: -2px;
+      border: 3px solid var(--border-color);
+      border-radius: 0 1rem 1rem 0;
+      background: var(--accent-color);
+      color: var(--bg-color);
+      font-size: 1.05rem;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+
+    #search-box-404 button:hover {
+      background: var(--hover-bg);
+      color: var(--hover-text);
+    }
+
+    @media (max-width: 600px) {
+      .error-container {
+        margin: 80px 15px 40px;
+        padding: 1.5rem;
+      }
+
+      .error-container h1 {
+        font-size: 3rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<button id="themeToggle" title="Dark Mode umschalten">🌙</button>
+
+<div class="error-container">
+  <h1>404</h1>
+  <h2>Produkt nicht gefunden</h2>
+
+  <p>
+    Entweder hat die Polizei die Seite gerade konfisziert,<br>
+    oder du hast den falschen Mix geraucht und die Realität verlassen.
+  </p>
+
+  <div class="error-links">
+    <a href="H%20index.html">← Zurück ins Hauptquartier</a>
+    <a href="T%20Beste%20Mixes.html">Beste Mixes anschauen</a>
+    <a href="G%20Spielmechaniken.html">Gameplay Grundlagen</a>
+    <a href="#" onclick="history.back(); return false;">Zurück zur letzten Seite</a>
+  </div>
+
+  <div id="search-box-404">
+    <input type="text" id="search-box-404 input" name="Suchen" placeholder="Suchen">
+    <button id="search-box-404 button">🔍</button>
+  </div>
+
+  <p style="margin-top: 2.5rem; font-style: italic; opacity: 0.8;">
+    Tipp: Wenn du high bist, hilft auch Ctrl + F nicht immer…
+  </p>
+</div>
+
+
+<footer class="FBox">
+  <p>Ein Projekt von Julian, Paul und Mattia</p>
+  <p>2025–2026, Pius-Gymnasium Aachen</p>
+</footer>
+
+<script src="darkmode.js" defer></script>
+
+<script>
+  document.querySelector('h1').addEventListener('click', function () {
+    this.style.animation = 'blink 0.6s 3';
+  });
+</script>
+
+<style>
+  @keyframes blink {
+    0%, 100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.2;
+    }
+  }
+</style>
+
+</body>
+</html>

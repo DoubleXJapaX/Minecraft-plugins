@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schedule 1 Wiki - Entwickler</title>
+  <link href="style.css" rel="stylesheet">
+  <script src="ScrollTop.js" defer></script>
+  <script src="darkmode.js" defer></script>
+  <script src="Function.js" defer></script>
+</head>
+
+<body>
+<button id="themeToggle" title="Dark Mode umschalten">🌙</button>
+<header>
+  <nav>
+    <div class="nav-container">
+      <ul class="main-nav">
+        <li class="nav-item">
+          <a href="H%20index.html" class="Tab1">Home</a>
+        </li>
+        <li class="nav-item has-dropdown">
+          <a href="G%20Spielmechaniken.html" class="Tab1">Gameplay</a>
+          <ul class="dropdown">
+            <li><a href="G%20Spielmechaniken.html">➤ Spielmechaniken</a></li>
+            <li><a href="G%20Businesses.html">➤ Businesses</a></li>
+            <li><a href="G%20Properties.html">➤ Properties</a></li>
+            <li><a href="G%20Glitches.html">➤ Glitches</a></li>
+          </ul>
+        </li>
+        <li class="nav-item has-dropdown">
+          <a href="T%20Beste%20Mixes.html" class="Tab1">Tipps</a>
+          <ul class="dropdown">
+            <li><a href="T%20Beste%20Mixes.html">➤ Mixe</a></li>
+            <li><a href="T%20Fahrzeuge.html">➤ Fahrzeuge</a></li>
+            <li><a href="T%20Beste%20Dealereinteilungen.html">➤ Dealer</a></li>
+            <li><a href="T%20Produktion%20Verkauf.html">➤ Layouts</a></li>
+          </ul>
+        </li>
+        <li class="nav-item has-dropdown">
+          <a href="E%20Entwickler.html" class="Tab1active">Entwickler</a>
+          <ul class="dropdown">
+            <li><a href="E%20Entwickler.html">➤ Entwicklerstudio</a></li>
+            <li><a href="E%20Community.html">➤ Community</a></li>
+            <li><a href="E%20Updates.html">➤ Updates</a></li>
+            <li><a href="E%20Zukunft.html" class="active">➤ Zukunft</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <div id="sucheBox">
+        <input type="text" id="label1" name="Suchen" placeholder="Suchen">
+        <button id="suchButton">🔍</button>
+      </div>
+
+      <button id="openMapBtn">Karte öffnen</button>
+    </div>
+  </nav>
+
+  <div align="center">
+    <img src="Bilder/Schedule 1 Logo.png" width="1000em" id="logo2">
+  </div>
+</header>
+<main>
+  <div class="PcenterD">
+
+    <h1 class="H1Border" align="center">Entwickler</h1>
+
+    <table align="center" class="CNAV">
+      <tr>
+        <th><a href="E Entwickler.html" class="Tab1">Entwicklerstudio</a></th>
+        <th><a href="E Community.html" class="Tab1">Community</a></th>
+        <th><a href="E Updates.html" class="Tab1">Updates</a></th>
+        <th><a href="E Updates.html" class="Tab1active">Zukunft</a></th>
+      </tr>
+    </table>
+
+    <div class="PBox">
+      <br>
+      <b>Geplante Inhalte & Updates:</b>
+      <br>
+      Die Entwickler von TVGS (Tyler’s Video Game Studio) haben eine zweijährige Update-Roadmap angekündigt, die das
+      Spiel kontinuierlich erweitern und verbessern soll. Zu den geplanten Features gehören:
+      <ul>
+        <br>
+        <li>Neue Drogenarten mit erweiterten Herstellungs- und Veredelungssystemen</li>
+        <br>
+        <li>Minispiele wie Angeln oder illegale Autorennen zur Auflockerung des Gameplays</li>
+        <br>
+        <li>Erweiterte Polizei-KI, inklusive Fahndungsstufen und verdeckter Ermittler</li>
+        <br>
+        <li>Dynamische Wetter- und Umweltsysteme, die Einfluss auf Ernte und Logistik nehmen</li>
+        <br>
+        <li>Koop-Modus mit erweiterten Multiplayer-Funktionen für gemeinsames Imperium-Management</li>
+      </ul>
+      <br><br>
+      <b>Internationale Herausforderungen & Chancen:</b>
+      <br>
+      Trotz des Erfolgs ist das Spiel nicht überall problemlos erhältlich – insbesondere in Australien wurde Schedule 1
+      aufgrund seiner Drogenthematik zeitweise von Steam entfernt. Die Entwickler arbeiten jedoch an einer entschärften
+      Version, um den rechtlichen Anforderungen in solchen Märkten zu entsprechen, ohne den Kern des Spiels zu
+      kompromittieren.
+      <br><br>
+      <b>Langfristige Vision:</b>
+      <br>
+      TVGS plant, Schedule 1 zu einer Plattform mit moddingfreundlicher Architektur auszubauen. Spieler sollen
+      langfristig eigene Inhalte erstellen, teilen und sogar eigene Szenarien mit neuen Städten und Storylines entwerfen
+      können. Zudem ist ein DLC-Modell geplant, das thematische Erweiterungen wie „Hyland Point: Kartellkrieg“ oder
+      „Synthetic Crisis“ einführen könnte.
+
+    </div>
+    <button id="scrollTopBtn" title="Zurück an den Anfang">Nach oben</button>
+  </div>
+</main>
+<footer class="FBox">
+  <p>Ein Projekt von Julian, Paul und Mattia</p>
+  <p>2025, Pius-Gymnasium Aachen</p>
+</footer>
+<div id="mapOverlay" style="display:none;">
+  <div id="overlayBg"></div>
+  <div id="overlayContent">
+    <div id="row">
+      <span id="overlaytext">Hyland Point.exe</span>
+      <button id="closeMapBtn">✖ Schließen</button>
+    </div>
+    <iframe src="https://mapgenie.io/schedule-1/maps/hyland-point"
+            style="width:100%; height:100%; border:none;"></iframe>
+  </div>
+</div>
+
+<script>
+  const openBtn = document.getElementById("openMapBtn");
+  const closeBtn = document.getElementById("closeMapBtn");
+  const overlay = document.getElementById("mapOverlay");
+
+  openBtn.addEventListener("click", () => {
+    overlay.style.display = "block";
+  });
+
+  closeBtn.addEventListener("click", () => {
+    overlay.style.display = "none";
+  });
+</script>
+</body>
+</html>

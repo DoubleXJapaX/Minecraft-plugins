@@ -1,0 +1,108 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding-top: 70px;
+}
+
+nav {
+  background-color: #D3E3E4;
+  padding: 5px;
+  border: 2px solid black;
+  border-radius: 0.5rem;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 99%;
+  z-index: 1000;
+}
+#Logo {
+  padding: 2px;
+  margin: 2px;
+}
+.menu > ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.menu > ul > li {
+  position: relative;
+}
+
+.Tab1 {
+  display: inline-block;
+  margin: 2px;
+  background-color: #6CA5A6;
+  border: solid black;
+  border-radius: 0.5rem;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.4);
+  padding: 8px 12px;
+  color: white;
+  text-decoration: none;
+  font-size: large;
+}
+
+.Tab1:hover {
+  background-color: #5a8a8b;
+  color: white;
+}
+
+.submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  padding: 0;
+  margin: 0;
+  background-color: #D3E3E4;
+  min-width: 150px;
+  border: 2px solid black;
+  border-radius: 0.5rem;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+  opacity: 0;
+  list-style: none;
+  transform: translateY(-10px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.dropdown:hover .submenu {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.submenu li a {
+  display: block;
+  padding: 10px 15px;
+  color: black;
+  text-decoration: none;
+}
+
+.submenu li a:hover {
+  background-color: #6CA5A6;
+  border-radius: 0.4rem;
+}
+
+.submenu li::before {
+  float: left;
+  content: "➤";
+  color: #333;
+  margin: 8px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #D3E3E4;
+  border-top: 2px solid black;
+  margin-top: 50px;
+}
+
+main {
+  padding: 20px;
+}

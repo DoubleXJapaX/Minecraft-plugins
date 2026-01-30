@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schedule 1 Wiki - Entwickler</title>
+  <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+      <table>
+        <tr>
+          <th><a href="H%20index.html" class="Tab1">Home</a></th>
+          <th><a href="G%20Spielmechaniken.html" class="Tab1">Gameplay</a></th>
+          <th><a href="T%20Beste%20Mixes.html" class="Tab1">Tipps</a></th>
+          <th><a href="E%20Entwickler.html" class="Tab1active">Entwickler</a></th>
+        </tr>
+      </table>
+
+      <div id="sucheBox">
+        <input type="text" id="label1" name="Suchen" placeholder="Suchen">
+        <button id="suchButton">🔍</button>
+      </div>
+      <button id="openMapBtn">Karte öffnen</button>
+    </div>
+  </nav>
+
+  <script src="Function.js"></script>
+
+  <div align="center">
+    <img src="Bilder/Schedule 1 Logo.png" width="1000em" id="logo">
+  </div>
+</header>
+<main>
+  <div class="PcenterD">
+
+    <h1 class="H1Border" align="center">Entwickler</h1>
+
+    <div>
+      <table align="Center" class="CNAV">
+        <tr>
+          <th><a href="E%20Entwickler.html" class="Tab1active">Entwicklerstudio</a></th>
+          <th><a href="E%20Community.html" class="Tab1">Community</a></th>
+          <th><a href="E Updates.html" class="Tab1">Updates</a></th>
+          <th><a href="E Zukunft.html" class="Tab1">Zukunft</a></th>
+        </tr>
+      </table>
+    </div>
+
+    <p class="PBox">Über den Entwickler selbst ist nicht allzu viel bekannt, außer dass er Tyler heißt und dass er unter
+      dem Namen "<a href="https://www.scheduleonegame.com/presskit/index.html">Tyler`s Video Game Studios</a>" agiert
+      und Videopsiele veröffentlicht. Ein weiterer interessanter Fakt ist, dass er das Studio (noch) alleine betreibt
+      und dass es aus Sydney, Australien kommt. Zudem wurde es erst im Jahr 2024 gegründet.
+      Weitere Mitwirkenden sind "<a href="https://soundcloud.com/user-37683766">KAESUL</a>", der für die Musik
+      verantwortlich ist und noch "Cody To", der für die Graffitis in der ganzen Stadt zuständig ist. Jedoch wird
+      spekuliert, dass das Entwicklerstudio bald Zuwachs bekommt!
+      <br><br>
+      <b>Hier ein Graffiti von Cody To:</b>
+      <br>
+      <img src=https://pbs.twimg.com/media/GomGwTKW4AAXEWB.jpg class="IMG2" align="left"></p>
+
+  </div>
+</main>
+<footer class="FBox">
+  <p>Ein Projekt von Julian, Paul und Mattia</p>
+  <p>2025, Pius-Gymnasium Aachen</p>
+</footer>
+<div id="mapOverlay" style="display:none;">
+  <div id="overlayBg"></div>
+  <div id="overlayContent">
+    <button id="closeMapBtn">✖ Schließen</button>
+    <iframe src="https://mapgenie.io/schedule-1/maps/hyland-point"
+            style="width:100%; height:100%; border:none;"></iframe>
+  </div>
+</div>
+
+<script>
+  const openBtn = document.getElementById("openMapBtn");
+  const closeBtn = document.getElementById("closeMapBtn");
+  const overlay = document.getElementById("mapOverlay");
+
+  openBtn.addEventListener("click", () => {
+    overlay.style.display = "block";
+  });
+
+  closeBtn.addEventListener("click", () => {
+    overlay.style.display = "none";
+  });
+</script>
+</body>
+</html>
